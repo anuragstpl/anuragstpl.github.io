@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Lull: free sleep sounds mixer for Android</title>
+<meta name="description" content="Mix rain, fan, ocean and brown noise for sleep. Free, with a fade-out timer.">
+<link rel="canonical" href="https://anuragstpl.github.io/lull/">
+<link rel="icon" href="img/favicon-32.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Lull: free sleep sounds mixer for Android">
+<meta property="og:description" content="Mix rain, fan, ocean and brown noise for sleep. Free, with a fade-out timer."><meta property="og:url" content="https://anuragstpl.github.io/lull/">
+<meta property="og:image" content="https://anuragstpl.github.io/lull/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<script type='application/ld+json'>{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Lull: Sleep Sounds", "operatingSystem": "Android", "applicationCategory": "LifestyleApplication", "description": "Mix rain, fan, ocean and brown noise for sleep. Free, with a fade-out timer.", "url": "https://anuragstpl.github.io/lull/", "image": "https://anuragstpl.github.io/lull/img/icon-512.png", "installUrl": "https://play.google.com/store/apps/details?id=com.anuragstpl.lull", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "AIPATH DIGINEXT PRIVATE LIMITED"}}</script>
+<style>@font-face{font-family:'Fraunces';font-weight:600;font-display:swap;src:url('/fonts/fraunces-latin-600-normal.woff2') format('woff2')}@font-face{font-family:'DM Sans';font-weight:400;font-display:swap;src:url('/fonts/dm-sans-latin-400-normal.woff2') format('woff2')}@font-face{font-family:'DM Sans';font-weight:700;font-display:swap;src:url('/fonts/dm-sans-latin-700-normal.woff2') format('woff2')}
+:root{--bg:#0c0d16;--bg2:#151729;--ink:#ecebf5;--muted:#9a9cb8;--acc:#b9b0ff;--acc-ink:#14122e;--card:#171a28;--line:#2c2f45}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'DM Sans',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px}.top a{color:var(--muted);text-decoration:none}
+h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.02em;line-height:1.1;margin:0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 56px}
+.brand{display:flex;gap:16px;align-items:center;margin-bottom:28px}.brand img{width:64px;height:64px;border-radius:22%}
+.brand b{display:block;font-family:'Fraunces',serif;font-size:24px;line-height:1.1}.brand span{color:var(--muted);font-size:15px}
+.hero h1{font-size:clamp(38px,5.4vw,60px)}.lead{color:var(--muted);font-size:20px;margin:18px 0 28px}
+.play{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:18px;
+ padding:15px 26px;border-radius:999px;text-decoration:none}.play:before{content:'';border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent var(--acc-ink)}
+.note{color:var(--muted);font-size:14px;margin-top:14px}
+.phone{justify-self:center;width:min(300px,80vw);border-radius:38px;padding:9px;background:#0b0b0e;box-shadow:0 30px 70px rgba(0,0,0,0.5)}
+.phone img{display:block;width:100%;height:auto;border-radius:30px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:6px 0 18px;scroll-snap-type:x mandatory}
+.shots img{flex:none;width:230px;height:auto;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start}
+section{padding:40px 0}section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:22px}
+.feats{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.feats li{position:relative;padding-left:36px}.feats li:before{content:'\2713';position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;
+ background:var(--acc);color:var(--acc-ink);font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.was{color:var(--muted);text-decoration:line-through;margin:0 0 8px}.now{font-weight:700;margin:0}
+.about{max-width:760px}.about h3{font-size:21px;margin:26px 0 8px}.about ul{padding-left:22px;margin:0}.about p{margin:12px 0}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0 44px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.feats{grid-template-columns:1fr}}</style>
+</head><body>
+<div class="wrap">
+<div class="top"><a href="/">&larr; All apps</a><a href="https://play.google.com/store/apps/details?id=com.anuragstpl.lull">Google Play</a></div>
+<div class="hero">
+ <div>
+  <div class="brand"><img src="img/icon-192.png" alt="" width="64" height="64"><div><b>Lull</b><span>Sleep Sounds</span></div></div>
+  <h1>Mix your own sleep sound.</h1>
+  <p class="lead">Rain, fan, brown noise and more. It fades out at your alarm.</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.anuragstpl.lull&referrer=utm_source%3Dwebsite" data-base="https://play.google.com/store/apps/details?id=com.anuragstpl.lull">Free on Google Play</a>
+  <p class="note">Android · Free · No subscription · No account</p>
+ </div>
+ <div class="phone"><img src="img/1-mixer.webp" alt="Lull on a phone" width="282" height="454"></div>
+</div>
+<div class="shots"><img src='img/1-mixer.webp' alt='Lull screen' width='270' height='435' loading='lazy'><img src='img/2-night.webp' alt='Lull screen' width='270' height='435' loading='lazy'><img src='img/3-cabin-mix.webp' alt='Lull screen' width='270' height='435' loading='lazy'><img src='img/4-mixes.webp' alt='Lull screen' width='270' height='435' loading='lazy'></div>
+<section><h2>Nine sounds. Your mix. All night.</h2><ul class="feats"><li>Rain, fan, ocean, thunder, fireplace, forest</li><li>Brown, pink noise and a night train</li><li>Mix any of them, each at its own volume</li><li>Stops at your alarm, after 30 min or 1 h</li><li>A 90-second fade, so silence won&#x27;t wake you</li><li>Works offline. No account</li></ul></section>
+<section><h2>What's different</h2><div class="cards"><div class='card'><p class='was'>You can hear the loop repeat</p><p class='now'>Every sound is generated live, so nothing loops</p></div><div class='card'><p class='was'>It stops when the screen locks</p><p class='now'>Keeps playing all night with the screen off</p></div><div class='card'><p class='was'>The sleep timer costs extra</p><p class='now'>Stop at your alarm or on a timer, with a slow fade, free</p></div></div></section>
+<section class="about"><h2>About Lull</h2><p>Lull makes calm background sound for falling asleep, napping or focusing. Mix the sounds you like, set when they should stop, and put the phone down. Every feature is free: there is no subscription, no trial and no locked &quot;premium&quot; sounds. A single small banner keeps it that way, and it is hidden on the sleep screen.</p>
+<h3>Nine sounds, made live</h3>
+<ul><li>Rain, Fan, Brown noise, Pink noise, Ocean, Thunder, Fireplace, Night train and Forest</li><li>Each sound is generated on your phone as it plays, so there is no loop point, no audible seam and nothing to download</li><li>Every sound is balanced to the same loudness, so mixing never jumps in volume</li></ul>
+<h3>Mix your own</h3>
+<ul><li>Tap a sound to add it, and set its own volume</li><li>Save your favourite mixes, or start from presets like Rainy night, Ocean drift, Cabin in the woods, Storm passing, Sleeper car and Deep focus</li></ul>
+<h3>Stops when you want</h3>
+<ul><li>Stop at your next alarm, after 30 or 60 minutes, or play all night</li><li>A slow 90-second fade-out at the end, so the silence doesn&#x27;t wake you</li><li>Keeps playing with the screen off, with a Stop button in the notification</li></ul>
+<h3>A dark sleep screen</h3>
+<ul><li>Shows the time left, with large volume and pause buttons</li><li>Dims itself after a few seconds so the light stays out of your eyes</li></ul>
+<h3>Private by design</h3>
+<ul><li>No account, no sign-up, no microphone</li><li>Your mixes and settings stay on your device</li></ul>
+<p>Calm, dark design that is easy to use half-asleep.</p></section>
+<section><a class="play" href="https://play.google.com/store/apps/details?id=com.anuragstpl.lull&referrer=utm_source%3Dwebsite" data-base="https://play.google.com/store/apps/details?id=com.anuragstpl.lull">Free on Google Play</a></section>
+<footer>
+ <p>More free apps: <a href='/beatkeeper/'>Beatkeeper</a> · <a href='/fieldstamp/'>FieldStamp</a> · <a href='/folio/'>Folio</a></p>
+ <p><a href="https://github.com/anuragstpl/lull-app/blob/main/PRIVACY.md">Privacy policy</a> · <a href="https://github.com/anuragstpl/lull-app/issues">Report a problem or suggest a feature</a></p>
+ <p>© 2026 AIPATH DIGINEXT PRIVATE LIMITED. Google Play is a trademark of Google LLC.</p>
+</footer>
+</div>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search), r = [];
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (p.get(k)) r.push(k + '=' + p.get(k)); });
+  if (!p.get('utm_source')) r.unshift('utm_source=website');
+  document.querySelectorAll('a.play').forEach(function (a) {
+    a.href = a.getAttribute('data-base') + '&referrer=' + encodeURIComponent(r.join('&'));
+  });
+})();
+</script>
+</body></html>
