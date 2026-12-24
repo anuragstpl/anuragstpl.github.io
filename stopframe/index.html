@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Stopframe: free stop motion maker for Android, no watermark</title>
+<meta name="description" content="Make stop motion animations: onion skin, steady exposure, free MP4, no watermark">
+<link rel="canonical" href="https://anuragstpl.github.io/stopframe/">
+<link rel="icon" href="img/favicon-32.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Stopframe: free stop motion maker for Android, no watermark">
+<meta property="og:description" content="Make stop motion animations: onion skin, steady exposure, free MP4, no watermark"><meta property="og:url" content="https://anuragstpl.github.io/stopframe/">
+<meta property="og:image" content="https://anuragstpl.github.io/stopframe/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<script type='application/ld+json'>{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Stopframe: Stop Motion Maker", "operatingSystem": "Android", "applicationCategory": "MultimediaApplication", "description": "Make stop motion animations: onion skin, steady exposure, free MP4, no watermark", "url": "https://anuragstpl.github.io/stopframe/", "image": "https://anuragstpl.github.io/stopframe/img/icon-512.png", "installUrl": "https://play.google.com/store/apps/details?id=com.anuragstpl.stopframe", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "AIPATH DIGINEXT PRIVATE LIMITED"}}</script>
+<style>@font-face{font-family:'Bricolage Grotesque';font-weight:400;font-display:swap;src:url('/fonts/bricolage-grotesque-latin-400-normal.woff2') format('woff2')}@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-display:swap;src:url('/fonts/bricolage-grotesque-latin-700-normal.woff2') format('woff2')}@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-display:swap;src:url('/fonts/bricolage-grotesque-latin-800-normal.woff2') format('woff2')}
+:root{--bg:#18122a;--bg2:#221a38;--ink:#f4f0ff;--muted:#a99fc4;--acc:#c6ff3d;--acc-ink:#18122a;--card:#221a38;--line:#2f2647}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Bricolage Grotesque',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px}.top a{color:var(--muted);text-decoration:none}
+h1,h2,h3{font-family:'Bricolage Grotesque',Georgia,serif;font-weight:800;letter-spacing:-.02em;line-height:1.1;margin:0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 56px}
+.brand{display:flex;gap:16px;align-items:center;margin-bottom:28px}.brand img{width:64px;height:64px;border-radius:22%}
+.brand b{display:block;font-family:'Bricolage Grotesque',serif;font-size:24px;line-height:1.1}.brand span{color:var(--muted);font-size:15px}
+.hero h1{font-size:clamp(38px,5.4vw,60px)}.lead{color:var(--muted);font-size:20px;margin:18px 0 28px}
+.play{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:18px;
+ padding:15px 26px;border-radius:999px;text-decoration:none}.play:before{content:'';border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent var(--acc-ink)}
+.note{color:var(--muted);font-size:14px;margin-top:14px}
+.phone{justify-self:center;width:min(300px,80vw);border-radius:38px;padding:9px;background:#0b0b0e;box-shadow:0 30px 70px rgba(0,0,0,0.5)}
+.phone img{display:block;width:100%;height:auto;border-radius:30px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:6px 0 18px;scroll-snap-type:x mandatory}
+.shots img{flex:none;width:230px;height:auto;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start}
+section{padding:40px 0}section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:22px}
+.feats{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.feats li{position:relative;padding-left:36px}.feats li:before{content:'\2713';position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;
+ background:var(--acc);color:var(--acc-ink);font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.was{color:var(--muted);text-decoration:line-through;margin:0 0 8px}.now{font-weight:700;margin:0}
+.about{max-width:760px}.about h3{font-size:21px;margin:26px 0 8px}.about ul{padding-left:22px;margin:0}.about p{margin:12px 0}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0 44px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.feats{grid-template-columns:1fr}}</style>
+</head><body>
+<div class="wrap">
+<div class="top"><a href="/">&larr; All apps</a><a href="https://play.google.com/store/apps/details?id=com.anuragstpl.stopframe">Google Play</a></div>
+<div class="hero">
+ <div>
+  <div class="brand"><img src="img/icon-192.png" alt="" width="64" height="64"><div><b>Stopframe</b><span>Stop Motion Maker</span></div></div>
+  <h1>Make it move, one frame at a time.</h1>
+  <p class="lead">Onion skin, steady exposure, a frame-by-frame timeline, and MP4 or GIF with no watermark.</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.anuragstpl.stopframe&referrer=utm_source%3Dwebsite" data-base="https://play.google.com/store/apps/details?id=com.anuragstpl.stopframe">Free on Google Play</a>
+  <p class="note">Android · Free · No subscription · No account</p>
+ </div>
+ <div class="phone"><img src="img/1-capture.webp" alt="Stopframe on a phone" width="282" height="454"></div>
+</div>
+<div class="shots"><img src='img/1-capture.webp' alt='Stopframe screen' width='270' height='435' loading='lazy'><img src='img/2-timeline.webp' alt='Stopframe screen' width='270' height='435' loading='lazy'><img src='img/4-export.webp' alt='Stopframe screen' width='270' height='435' loading='lazy'><img src='img/5-saved.webp' alt='Stopframe screen' width='270' height='435' loading='lazy'><img src='img/6-films.webp' alt='Stopframe screen' width='270' height='435' loading='lazy'></div>
+<section><h2>A stop motion studio, free</h2><ul class="feats"><li>Onion skin to line up every move</li><li>Exposure and focus locked: no flicker</li><li>Timeline: reorder, hold or delete frames</li><li>6 to 24 frames per second</li><li>MP4 with music, GIF or the frames</li><li>No watermark, ever</li></ul></section>
+<section><h2>What's different</h2><div class="cards"><div class='card'><p class='was'>Watermark unless you pay</p><p class='now'>No watermark on anything you make</p></div><div class='card'><p class='was'>MP4 export is a paid upgrade</p><p class='now'>MP4, GIF and frames all free</p></div><div class='card'><p class='was'>Flickering frames</p><p class='now'>Exposure and focus locked after the first frame</p></div></div></section>
+<section class="about"><h2>About Stopframe</h2><p>Stopframe is a stop motion animation maker for your phone. Take a photo, move your clay, LEGO, toys or paper cut-outs a tiny bit, and take another; play it back and it moves. Onion skin shows your last frame faintly over the camera so every move lines up, and the camera&#x27;s exposure and focus stay locked after the first frame, so your film doesn&#x27;t flicker. Export an MP4 video with music, a looping GIF or the frames themselves. Every feature is free: no subscription, no account and no watermark on anything you make. One small banner keeps it that way.</p>
+<h3>A camera made for stop motion</h3>
+<ul><li>Onion skin: the last frame shown over the live camera, with adjustable strength</li><li>Steady exposure and focus after the first frame, so the light doesn&#x27;t flicker</li><li>Grid lines, and a self-timer so your hand is out of the shot</li><li>Undo the last frame, and preview your film any time while you shoot</li></ul>
+<h3>Edit frame by frame</h3>
+<ul><li>Timeline of every frame: move frames earlier or later, or delete them</li><li>Hold a frame for longer (up to 6×) for pauses and dramatic moments</li><li>6 to 24 frames per second</li><li>Portrait 9:16, 4:5 for feeds, or square</li></ul>
+<h3>Share your film</h3>
+<ul><li>MP4 video, with music or sound from your phone if you like</li><li>Looping GIF</li><li>ZIP of all the frames for editing elsewhere</li><li>Saved to your gallery in a Stopframe album, ready to share</li><li>No watermark, ever</li></ul>
+<h3>Good for</h3>
+<ul><li>Claymation, brickfilms and LEGO animation, toy and paper cut-out animation</li><li>School projects and art classes</li><li>Product videos and fun social posts</li></ul>
+<h3>Private by design</h3>
+<ul><li>No account and no sign-up; we run no server</li><li>Your films stay on your phone unless you share them</li></ul>
+<p>A free stop motion studio for clay animation, LEGO films and more.</p></section>
+<section><a class="play" href="https://play.google.com/store/apps/details?id=com.anuragstpl.stopframe&referrer=utm_source%3Dwebsite" data-base="https://play.google.com/store/apps/details?id=com.anuragstpl.stopframe">Free on Google Play</a></section>
+<footer>
+ <p>More free apps: <a href='/beatkeeper/'>Beatkeeper</a> · <a href='/lull/'>Lull</a> · <a href='/fieldstamp/'>FieldStamp</a> · <a href='/folio/'>Folio</a> · <a href='/grain/'>Grain</a> · <a href='/stave/'>Stave</a> · <a href='/snowball/'>Snowball</a> · <a href='/inkspread/'>Inkspread</a> · <a href='/tagsmith/'>Tagsmith</a> · <a href='/earmark/'>Earmark</a></p>
+ <p><a href="/stopframe/privacy/">Privacy policy</a> · <a href="https://github.com/anuragstpl/stopframe-app/issues">Report a problem or suggest a feature</a></p>
+ <p>© 2026 AIPATH DIGINEXT PRIVATE LIMITED. Google Play is a trademark of Google LLC.</p>
+</footer>
+</div>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search), r = [];
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (p.get(k)) r.push(k + '=' + p.get(k)); });
+  if (!p.get('utm_source')) r.unshift('utm_source=website');
+  document.querySelectorAll('a.play').forEach(function (a) {
+    a.href = a.getAttribute('data-base') + '&referrer=' + encodeURIComponent(r.join('&'));
+  });
+})();
+</script>
+</body></html>
