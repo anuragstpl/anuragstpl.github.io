@@ -125,12 +125,19 @@ for app in $APPS; do
   cd "$repo"
   ok "code at $(git rev-parse --short HEAD)"
 
+  ICONSET=src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset
+  # the generated project starts with Tauri's default icon: put the app's own icon set in
   if ! { npm ci && rm -rf src-tauri/gen/apple && npm run tauri ios init -- --ci \
+         && cp src-tauri/icons/ios/*.png "$ICONSET/" \
          && ruby scripts/ios-add-admob.rb && (cd src-tauri/gen/apple && xcodegen generate); } > "$log-prep.log" 2>&1; then
     warn "project setup failed — see $log-prep.log"; why "$log-prep.log"
     printf "%-13s %-6s %-9s %s\n" $app FAIL - "setup failed (logs/$app-prep.log)" >> "$SUMMARY"; continue
   fi
-  ok "Xcode project ready"
+  if ! cmp -s src-tauri/icons/ios/AppIcon-512@2x.png "$ICONSET/AppIcon-512@2x.png"; then
+    warn "the app icon did not get into the Xcode project"
+    printf "%-13s %-6s %-9s %s\n" $app FAIL - "app icon not in the project" >> "$SUMMARY"; continue
+  fi
+  ok "Xcode project ready (with the app's own icon)"
 
   # ---- simulator test ------------------------------------------------------
   rm -rf src-tauri/gen/apple/build
@@ -161,7 +168,8 @@ for app in $APPS; do
     BV="${VER%.*}.$(date +%y%m%d%H)"
     node -e "const f='./src-tauri/tauri.conf.json',c=require(f);c.bundle=c.bundle||{};c.bundle.iOS=c.bundle.iOS||{};c.bundle.iOS.bundleVersion='$BV';c.bundle.iOS.developmentTeam='$TEAM';require('fs').writeFileSync(f,JSON.stringify(c,null,2))"
     rm -rf src-tauri/gen/apple/build
-    if APPLE_DEVELOPMENT_TEAM="$TEAM" npm run tauri ios build -- --export-method app-store-connect --ci > "$log-release.log" 2>&1; then
+    if APPLE_DEVELOPMENT_TEAM="$TEAM" npm run tauri ios build -- --export-method app-store-connect --ci > "$log-release.log" 2>&1 \
+       && cmp -s src-tauri/icons/ios/AppIcon-512@2x.png "$ICONSET/AppIcon-512@2x.png"; then
       IPA=$(find src-tauri/gen/apple/build -name "*.ipa" | head -1)
       ARCHIVE=$(find src-tauri/gen/apple/build -maxdepth 2 -name "*.xcarchive" | head -1)
       [ -n "$IPA" ] && cp "$IPA" "$ROOT/ipas/$app-$BV.ipa"
