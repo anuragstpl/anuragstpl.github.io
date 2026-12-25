@@ -26,6 +26,8 @@ done
 [ -z "$APPS" ] && APPS="$ALL_APPS"
 
 bold() { printf "\033[1m%s\033[0m\n" "$*"; }
+# the lines of a log that say what went wrong (shown in the terminal so they can be copied)
+why() { grep -iE "error|fail|not installed|no space|denied|cannot|could not|unable" "$1" 2>/dev/null | grep -viE "warning:|0 errors|error\.rs|errors\.rs" | tail -n 8 | sed 's/^/      /'; }
 ok()   { printf "  \033[32m✓\033[0m %s\n" "$*"; }
 warn() { printf "  \033[33m!\033[0m %s\n" "$*"; }
 die()  { printf "\n\033[31m✗ %s\033[0m\n" "$*"; exit 1; }
@@ -48,11 +50,21 @@ if ! xcodebuild -checkFirstLaunchStatus >/dev/null 2>&1; then
   warn "Xcode needs its first-launch setup. Running it (may ask for your Mac password)…"
   sudo xcodebuild -runFirstLaunch || die "Open Xcode once and accept the licence, then run this again."
 fi
-if ! xcrun simctl list runtimes 2>/dev/null | grep -q "iOS"; then
-  warn "No iOS simulator installed. Downloading it (a few GB, takes a while)…"
-  xcodebuild -downloadPlatform iOS || die "Could not download the iOS simulator. In Xcode: Settings > Components > iOS."
+FREE_GB=$(df -g "$HOME" | awk 'NR==2{print $4}')
+if [ "${FREE_GB:-0}" -lt 25 ]; then
+  die "Only ${FREE_GB} GB free on this Mac. The builds need about 25 GB. Free some space (for example:
+   rm -rf ~/Library/Developer/Xcode/DerivedData ~/ios-release/repos
+   xcrun simctl delete unavailable) and run this again."
 fi
-ok "iOS simulator: $(xcrun simctl list runtimes | grep -m1 iOS | sed 's/ (.*//')"
+ok "${FREE_GB} GB free"
+# Xcode builds for the simulator only when the iOS platform of its own SDK is installed
+SDK_VER=$(xcrun --sdk iphonesimulator --show-sdk-version 2>/dev/null)
+SDK_MAJOR=${SDK_VER%%.*}
+if ! xcrun simctl list runtimes 2>/dev/null | grep -qE "^iOS ${SDK_MAJOR}\."; then
+  warn "The iOS ${SDK_MAJOR} simulator platform that Xcode ${SDK_VER} needs is not installed. Downloading it (about 8 GB, takes a while)…"
+  xcodebuild -downloadPlatform iOS || die "Could not download it. In Xcode: Settings > Components > iOS ${SDK_MAJOR}, then run this again."
+fi
+ok "iOS simulator: $(xcrun simctl list runtimes | grep -E "^iOS ${SDK_MAJOR}\." | tail -1 | sed 's/ (.*//') (SDK ${SDK_VER})"
 
 if ! command -v brew >/dev/null 2>&1; then
   for p in /opt/homebrew/bin/brew /usr/local/bin/brew; do [ -x "$p" ] && eval "$("$p" shellenv)"; done
@@ -115,7 +127,7 @@ for app in $APPS; do
 
   if ! { npm ci && rm -rf src-tauri/gen/apple && npm run tauri ios init -- --ci \
          && ruby scripts/ios-add-admob.rb && (cd src-tauri/gen/apple && xcodegen generate); } > "$log-prep.log" 2>&1; then
-    warn "project setup failed — see $log-prep.log"
+    warn "project setup failed — see $log-prep.log"; why "$log-prep.log"
     printf "%-13s %-6s %-9s %s\n" $app FAIL - "setup failed (logs/$app-prep.log)" >> "$SUMMARY"; continue
   fi
   ok "Xcode project ready"
@@ -136,10 +148,10 @@ for app in $APPS; do
           *) SIM="FAIL"; NOTE="walkthrough: ${W:-no result} (logs/$app-walk.log)"; warn "walkthrough FAILED — see $log-walk.log" ;; esac
       fi
     else
-      SIM="FAIL"; NOTE="sim test failed (logs/$app-sim-test.log)"; warn "simulator test FAILED — see $log-sim-test.log"
+      SIM="FAIL"; NOTE="sim test failed (logs/$app-sim-test.log)"; warn "simulator test FAILED — see $log-sim-test.log"; tail -n 4 "$log-sim-test.log" | sed 's/^/      /'
     fi
   else
-    SIM="FAIL"; NOTE="sim build failed (logs/$app-sim-build.log)"; warn "simulator build FAILED — see $log-sim-build.log"
+    SIM="FAIL"; NOTE="sim build failed (logs/$app-sim-build.log)"; warn "simulator build FAILED — see $log-sim-build.log"; why "$log-sim-build.log"
   fi
 
   # ---- release build + upload ---------------------------------------------
@@ -166,7 +178,7 @@ for app in $APPS; do
       if grep -q "No Accounts\|No account for team\|requires a development team\|No profiles for" "$log-release.log"; then
         NOTE="signing: sign in to Xcode > Settings > Accounts with team $TEAM, then rerun"
       else NOTE="release build failed (logs/$app-release.log)"; fi
-      warn "release build FAILED — $NOTE"
+      warn "release build FAILED — $NOTE"; why "$log-release.log"
     fi
     git checkout -q -- src-tauri/tauri.conf.json
   elif [ "$UPLOAD" = 1 ]; then
@@ -174,6 +186,9 @@ for app in $APPS; do
   fi
   printf "%-13s %-6s %-9s %s\n" "$app" "$SIM" "$UP" "$NOTE" >> "$SUMMARY"
   cd "$ROOT"
+  # free the space this app's build took (Rust and Xcode build files); logs, screenshots and IPAs stay
+  rm -rf "$repo/src-tauri/target" "$repo/node_modules" "$repo/src-tauri/gen/apple/build"
+  find "$HOME/Library/Developer/Xcode/DerivedData" -maxdepth 1 -iname "${app}*" -exec rm -rf {} + 2>/dev/null
 done
 
 bold "3/3  Done"
