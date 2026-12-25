@@ -126,6 +126,15 @@ for app in $APPS; do
     rm -rf "$ROOT/sim/$app"
     if bash scripts/ios-sim-test.sh "$ROOT/sim/$app" > "$log-sim-test.log" 2>&1; then
       SIM="PASS"; ok "simulator: launched and kept running (screenshots in sim/$app)"
+      # walk through the screens, the same steps as the Android emulator test
+      APPDIR=$(find src-tauri/gen/apple/build -maxdepth 4 -type d -name "*.app" | head -1)
+      WALK=scripts/smoke/ios-smoke.sh; [ -f "$WALK" ] || WALK=scripts/smoke/smoke.sh
+      if [ -f scripts/smoke/ios-head.sh ] && [ -n "$APPDIR" ]; then
+        SMOKE_HEAD=ios-head.sh bash "$WALK" "$APPDIR" "$ROOT/sim/$app/walk" > "$log-walk.log" 2>&1
+        W=$(cat "$ROOT/sim/$app/walk/result.txt" 2>/dev/null)
+        case "$W" in PASS*) ok "walkthrough: $W (screens in sim/$app/walk)" ;;
+          *) SIM="FAIL"; NOTE="walkthrough: ${W:-no result} (logs/$app-walk.log)"; warn "walkthrough FAILED — see $log-walk.log" ;; esac
+      fi
     else
       SIM="FAIL"; NOTE="sim test failed (logs/$app-sim-test.log)"; warn "simulator test FAILED — see $log-sim-test.log"
     fi
