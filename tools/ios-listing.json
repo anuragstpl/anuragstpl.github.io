@@ -1,0 +1,292 @@
+{
+ "tiffinrun": {
+  "name": "Tiffin Run: Dabbawala Game",
+  "subtitle": "Mumbai lunchbox delivery game",
+  "promo": "Collect the tiffins, sort the boxes by their codes, catch the local train and deliver every lunch before the bell. No timers, no in-app purchases.",
+  "keywords": "dabbawala,mumbai,india,tiffin,lunch,delivery,train,sorting,cycle,route,strategy,offline,casual",
+  "description": "Tiffin Run is a game about Mumbai's dabbawalas, the lunch box carriers who deliver hot home-cooked tiffins across the city every day and almost never get one wrong. Plan your cycle route through the lanes, sort each box by the code on its lid, hand crates on at the stations and weave through the traffic to get every lunch to its office before the bell.\n\nFOUR SHORT PHASES EVERY DAY\n• Collect: plan a route through the lanes to pick up tiffins from home kitchens before the 9:40 train\n• Sort: put every box in the right crate by the code painted on its lid\n• Ride: pass the crates to the teams waiting at each station on the way south\n• Deliver: steer the bike past cows, autos and handcarts and drop each lunch at its office before 12:30\n\nA CITY THAT GETS BUSIER\n• New codes, more stops and trickier lanes as the days go on\n• Monsoon Mondays: puddles, slow roads and soggy customers\n• A complaint if too many lunches go astray, and a chance to win the customer back\n\nTIPS, NOTES AND RECIPES\n• Good days pay tips for your crew and gear: train Raju, Salim and Meena, a faster cycle, wider crates and rain covers\n• Handwritten notes from the families who cook the lunches\n• Collect the family recipes that turn up in the tiffins\n\nMORE WAYS TO PLAY\n• A daily challenge, the same day for every player\n• Endless Rush Hour mode after Day 30\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never while you play\n• Watch an optional video for a reward: double tips, a route hint or a forgiven complaint\n• An occasional full-screen ad between days, never in the first three days\n\nNo account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/tiffinrun/",
+  "marketing": "https://anuragstpl.github.io/tiffinrun/",
+  "privacy": "https://anuragstpl.github.io/tiffinrun/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_SIMULATION",
+   "GAMES_CASUAL"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "lostproperty": {
+  "name": "Lost Property: Office Puzzle",
+  "subtitle": "Cosy clue puzzle at the desk",
+  "promo": "Every umbrella has an owner. Ask the right questions, read the clues and hand each lost thing back before the next train leaves.",
+  "keywords": "lost and found,detective,clues,logic,deduction,mystery,cozy,station,owners,brain,relaxing,offline",
+  "description": "Lost Property is a cosy deduction game. You run the lost-and-found desk at a busy railway station. One by one, people come to the counter and tell you what they lost: \"I left my umbrella on the 8:15. It's blue... no, navy. It has a wooden duck handle.\" Find it on the shelves among dozens of near-identical umbrellas, bags, hats, toys and books before their patience runs out.\n\nHOW IT WORKS\n• Listen to each person's description: colour, pattern, a name tag, the train they were on\n• Read the tags on the shelf: item number and the time it was handed in\n• Ask one good question when the clues aren't enough\n• Hand over the right thing, and watch a little reunion happen\n\nA DESK THAT GETS BUSIER\n• Shelves of umbrellas, bags, hats, toys and books\n• More people in the queue, vaguer descriptions and look-alike items\n• Things nobody claims go to charity at the end of the week\n\nSTORIES AND SUPPLIES\n• Good days turn up short stories about what happened next: a teddy that went home, a best man's speech found just in time\n• Thank-you tips buy supplies for the desk: a brighter lamp, a pot of tea and filing cards\n\nMORE TO PLAY\n• A daily mystery case, the same for every player\n• 20 stories to collect\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never at the desk\n• Watch an optional video for three extra questions the next day\n• An occasional full-screen ad between days, never in the first three days\n\nNo account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/lostproperty/",
+  "marketing": "https://anuragstpl.github.io/lostproperty/",
+  "privacy": "https://anuragstpl.github.io/lostproperty/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_PUZZLE",
+   "GAMES_CASUAL"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "signalbox": {
+  "name": "Signal Box: Railway Puzzle",
+  "subtitle": "Calm railway points puzzle",
+  "promo": "Throw the points and send every train to its own platform. Calm, clever rail puzzles with no timers and no in-app purchases.",
+  "keywords": "train,rail,signal,points,switch,track,platform,traffic,logic,relaxing,brain,offline,junction",
+  "description": "Signal Box is a railway puzzle game. You run the signal box at a busy junction. Trains roll in from the lines at the top, each coloured and numbered for its platform. Tap the points to switch them and steer every train home before it reaches the wrong platform.\n\nHOW IT WORKS\n• Each train shows the colour and number of its platform\n• Tap a set of points to switch it left or right\n• Get every train to its own platform: three wrong arrivals and the signal lamps go out\n• Plan ahead: the next train is already on its way\n\nJUNCTIONS THAT GET BUSIER\n• More platforms and more points at every junction\n• Faster traffic and trains that arrive closer together\n\nMORE WAYS TO PLAY\n• An endless night shift: how many trains can you bring home?\n• A daily timetable, the same for every player\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never during a shift\n• Watch an optional video to relight a lamp or carry a spare into the next shift\n• An occasional full-screen ad between shifts, never in the first three\n\nShort shifts, perfect for a few minutes on the bus or the train. No account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/signalbox/",
+  "marketing": "https://anuragstpl.github.io/signalbox/",
+  "privacy": "https://anuragstpl.github.io/signalbox/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_PUZZLE",
+   "GAMES_STRATEGY"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "gullpoint": {
+  "name": "Gull Point: Lighthouse Keeper",
+  "subtitle": "Guide ships past the rocks",
+  "promo": "Steer the lighthouse beam, sound the horn in the fog and bring every ship home before the oil runs low.",
+  "keywords": "lighthouse,keeper,ships,sea,night,beam,fog,boats,relaxing,cozy,ocean,offline,storm",
+  "description": "Keeper of Gull Point is a lighthouse game. Night falls on Gull Point and the ships come in: fishing boats, ferries and cargo ships, each sailing close by a reef it can't see in the dark. You are the keeper. Turn the lamp and keep every ship lit as it passes the rocks.\n\nHOW IT WORKS\n• Drag anywhere to turn the beam\n• Keep each ship lit while it is near the rocks; a ship left in the dark by a reef runs aground\n• Hold to focus the beam for a longer reach, but it burns oil twice as fast\n• Sound the horn when the fog rolls in\n• Watch the lamp oil: an empty lamp means a dark sea\n\nNIGHTS THAT GET HARDER\n• More ships, faster ships and ships that arrive together\n• Fog banks, longer nights and more reefs\n• Bring enough ships through by dawn and the harbour pays your wages\n\nTHE KEEPER'S LIFE\n• Spend your wages on a wider lens, a louder horn and a bigger oil tank\n• Crews you saved send postcards\n• The keeper's logbook remembers every night\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never during a night\n• Watch an optional video for a full tank or to refill an empty lamp\n• An occasional full-screen ad between nights, never in the first three\n\nA calm, atmospheric game for a few minutes before bed. No account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/gullpoint/",
+  "marketing": "https://anuragstpl.github.io/gullpoint/",
+  "privacy": "https://anuragstpl.github.io/gullpoint/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_CASUAL",
+   "GAMES_SIMULATION"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "walkies": {
+  "name": "Walkies: Dog Walk Puzzle",
+  "subtitle": "Draw routes, untangle leads",
+  "promo": "Draw each dog's route to the park without tangling the leads. Cute, calm line puzzles with no timers and no in-app purchases.",
+  "keywords": "dog,dogs,walk,walker,park,draw,lines,path,leash,cute,pets,relaxing,logic,offline",
+  "description": "Walkies is a route-drawing puzzle game about walking dogs. Every park has a handful of dogs at the gate and the things they want: a ball, a bone, a frisbee, the water bowl. Draw each dog's route with your finger, round the pond, the benches and the trees, and don't let the leads cross.\n\nHOW IT WORKS\n• Draw a route from each dog to the thing it wants\n• Go round ponds, benches, trees and flower beds\n• Don't let two leads cross, or you'll have a tangle\n• Tap Let's go and watch your pack set off\n\nDOGS WITH HABITS\n• Bijou the poodle won't set a paw in a puddle\n• Mochi the shiba has to sniff every flower bed\n• A new dog joins your walks every other park, with 24 to meet\n• Each one's habits are shown in My dogs\n\nPARKS AND STARS\n• Shorter routes earn more stars\n• New parks with bigger ponds, more benches and more dogs at once\n• Stuck? Ask for a hint\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never while you draw\n• Watch an optional video for a route hint\n• An occasional full-screen ad between parks, never in the first three\n\nA gentle puzzle for dog lovers of any age. No account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/walkies/",
+  "marketing": "https://anuragstpl.github.io/walkies/",
+  "privacy": "https://anuragstpl.github.io/walkies/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_PUZZLE",
+   "GAMES_CASUAL"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "elevatorrush": {
+  "name": "Elevator Rush: Lift Game",
+  "subtitle": "Run the lifts in a busy tower",
+  "promo": "Send the lifts, keep the mood bar out of the red and get every rider to the right floor through the morning, lunch and evening rush.",
+  "keywords": "elevator,lift,tower,building,office,dispatch,floors,rush hour,manager,tycoon,strategy,offline",
+  "description": "Elevator Rush is a lift dispatching game. People turn up on every floor of an office tower with a tag showing where they're going. You run the lifts. Tap a lift, tap a floor, and it goes there: it picks everyone up, then drops each rider at their floor.\n\nHOW IT WORKS\n• Tap a floor to send the selected lift there; tap a lift to choose it\n• A lift picks up everyone waiting and takes each rider to the floor on their tag\n• Watch the tags: a red one means someone is getting cross\n• Leave people waiting too long and they take the stairs\n\nRUSH HOURS\n• A morning rush from the lobby up, a lunch rush all over, an evening rush back down\n• Keep three in four riders happy to move on\n• Clear all three rushes to open the next, taller tower\n\nTWELVE TOWERS\n• From Harbour Tower to Skyline One, each with more floors and more people\n• Bigger lifts in the taller towers\n\nUPGRADES\n• Faster doors, so lifts load quicker at every stop\n• A fourth shaft for one more lift\n• An express lift that runs at double speed\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never during a rush\n• Watch an optional video to double a rush's coins\n• An occasional full-screen ad between rushes, never in the first three\n\nQuick rushes of a minute or two. No account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/elevatorrush/",
+  "marketing": "https://anuragstpl.github.io/elevatorrush/",
+  "privacy": "https://anuragstpl.github.io/elevatorrush/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_SIMULATION",
+   "GAMES_CASUAL"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "firelookout": {
+  "name": "Fire Lookout: Wildfire Game",
+  "subtitle": "Spot smoke, send the crew",
+  "promo": "Watch the ridges from your tower. When smoke rises, take a bearing and send the right crew before the fire spreads.",
+  "keywords": "wildfire,forest,fire,ranger,tower,smoke,helicopter,firefighter,crew,dispatch,bearing,offline",
+  "description": "Fire Lookout is a wildfire lookout game. You sit in a lookout tower above the forest, watching the ridges all the way round. When smoke rises, find it, take a bearing and send the right crew before the fire spreads.\n\nHOW IT WORKS\n• Drag the view to look all the way round from your tower\n• Tap a column of smoke to take its bearing and distance\n• Pick a crew and send it: the bearing is on the button\n• Fires grow while you decide; one that gets too big spreads and burns forest\n\nTHE RIGHT CREW FOR THE JOB\n• Ground crews: good for small fires, slow on the trails\n• Helicopter: fast, with a small water drop\n• Water bomber: stops anything, but needs time to reload\n• A crew that's too small knocks a fire down; send another to finish it\n\nA SUMMER SEASON\n• Thirty days, each a little hotter and busier\n• Cool mornings, hot and dry afternoons and gusty days that make fires grow faster\n• More crews join as the season goes on\n• A daily report with a map of the day's fires, the forest lost, your fastest spot and a ranger's note\n• A season report with your totals and your best run of perfect days\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never while you're in the tower\n• Watch an optional video for a spare helicopter the next day\n• An occasional full-screen ad between days, never in the first three\n\nNo account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/firelookout/",
+  "marketing": "https://anuragstpl.github.io/firelookout/",
+  "privacy": "https://anuragstpl.github.io/firelookout/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_SIMULATION",
+   "GAMES_STRATEGY"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "snowplow": {
+  "name": "Snowplow Night: Route Puzzle",
+  "subtitle": "Clear the roads before dawn",
+  "promo": "Plan the plow's route through a snowed-in town and clear the hospital, bus and fire station roads before six.",
+  "keywords": "snow,plow,plough,winter,route,roads,town,truck,salt,map,logic,brain,night,offline",
+  "description": "Snowplow Night is a route planning puzzle. It's two in the morning, the snow is falling and the town wakes at six. You drive the snowplow. Plan a route through the streets so the roads that matter most are clear by morning, and be back at the depot before dawn.\n\nHOW IT WORKS\n• Drag from the plow, street by street, to plan your route\n• Each sign shows when its road must be clear: the hospital, the school, the buses, the fire station\n• Every street uses fuel, and the plow has to be home by six\n• Tap Drive the route and watch the plow clear the town\n\nSNOW THAT KEEPS FALLING\n• On heavy snow nights, streets you clear early fill in again\n• Salt a street to keep it clear until morning\n• Blizzards make the planning tighter\n\nMORNING REPORT\n• Find out which priority roads were ready in time\n• See how many roads you cleared and when you got home\n• Coins for every good night\n\nTHE GARAGE\n• A wider blade: one pass per street, so every street takes less time\n• A salt spreader: more salt every night\n• A bigger tank: more streets of fuel\n• New towns open up as you go, from Pinecrest to Aspen Gap\n\nFREE, FAIR ADS\n• Free to play, with no in-app purchases\n• A small banner on menu screens only, never while you plan or plow\n• Watch an optional video for a full fuel tank the next night\n• An occasional full-screen ad between nights, never in the first three\n\nA quiet, thoughtful puzzle for a winter evening. No account and no sign-up. Works offline. Your progress stays on your phone.",
+  "support": "https://anuragstpl.github.io/snowplow/",
+  "marketing": "https://anuragstpl.github.io/snowplow/",
+  "privacy": "https://anuragstpl.github.io/snowplow/privacy/",
+  "category": "GAMES",
+  "subcategories": [
+   "GAMES_PUZZLE",
+   "GAMES_STRATEGY"
+  ],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "beatkeeper": {
+  "name": "Beatkeeper: Metronome & Tuner",
+  "subtitle": "Metronome & tuner, all free",
+  "promo": "A steady metronome and an accurate tuner in one app. Every feature is free: no subscription, no trial, no pro mode.",
+  "keywords": "tempo,bpm,tap,guitar,bass,ukulele,violin,practice,drum,click,chromatic,pitch,piano",
+  "description": "Beatkeeper is a metronome and a tuner in one app, built for daily practice. Every feature is free: there is no subscription, no trial and no locked \"pro\" mode. A single small banner at the bottom of the screen keeps it that way.\n\nMETRONOME\n• Rock-steady timing from a sample-accurate audio engine written in Rust, so the click does not drift, even after a long session\n• 20 to 300 BPM: drag the dial, use the + and − buttons (hold to repeat), or tap the tempo in\n• Any meter, with presets for common time, waltz and march\n• Tap a beat to accent it, play it normally or mute it\n• Subdivide into eighths, triplets or sixteenths\n• Four click sounds: woodblock, beep, click and cowbell\n• Tempo names (Largo, Andante, Allegro, Presto…) shown as you go\n• Adjustable click volume, and an option to keep the screen on while playing\n\nTUNER\n• Fast, stable pitch detection that shows the note and how many cents sharp or flat you are\n• Instruments: guitar (standard and drop D), bass, ukulele, violin, or chromatic for any note\n• Auto-detects which string you are playing\n• Adjustable reference pitch (A4), for orchestras and older recordings\n\nPRIVATE BY DESIGN\n• No account, no sign-up\n• The microphone is used only by the tuner, and the sound is analysed on your phone; it is never recorded or uploaded\n• Your settings stay on your device\n\nClean, modern design with large controls that are easy to hit on a music stand.",
+  "support": "https://anuragstpl.github.io/beatkeeper/",
+  "marketing": "https://anuragstpl.github.io/beatkeeper/",
+  "privacy": "https://github.com/anuragstpl/beatkeeper-app/blob/main/PRIVACY.md",
+  "category": "MUSIC",
+  "subcategories": [],
+  "secondary": "EDUCATION",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "lull": {
+  "name": "Lull: Brown Noise Sleep Sounds",
+  "subtitle": "White noise, rain & fan sounds",
+  "promo": "Mix calm sounds for sleep, naps or focus, set when they stop and put the phone down. Every sound is free, with no subscription.",
+  "keywords": "sleep,white noise,rain,fan,ocean,thunder,pink noise,baby,nap,focus,relax,timer,alarm",
+  "description": "Lull makes calm background sound for falling asleep, napping or focusing. Mix the sounds you like, set when they should stop, and put the phone down. Every feature is free: there is no subscription, no trial and no locked \"premium\" sounds. A single small banner keeps it that way, and it is hidden on the sleep screen.\n\nNINE SOUNDS, MADE LIVE\n• Rain, Fan, Brown noise, Pink noise, Ocean, Thunder, Fireplace, Night train and Forest\n• Each sound is generated on your phone as it plays, so there is no loop point, no audible seam and nothing to download\n• Every sound is balanced to the same loudness, so mixing never jumps in volume\n\nMIX YOUR OWN\n• Tap a sound to add it, and set its own volume\n• Save your favourite mixes, or start from presets like Rainy night, Ocean drift, Cabin in the woods, Storm passing, Sleeper car and Deep focus\n\nSTOPS WHEN YOU WANT\n• Stop at your next alarm, after 30 or 60 minutes, or play all night\n• A slow 90-second fade-out at the end, so the silence doesn't wake you\n• Keeps playing with the screen off and while you use other apps\n\nA DARK SLEEP SCREEN\n• Shows the time left, with large volume and pause buttons\n• Dims itself after a few seconds so the light stays out of your eyes\n\nPRIVATE BY DESIGN\n• No account, no sign-up, no microphone\n• Your mixes and settings stay on your device\n\nCalm, dark design that is easy to use half-asleep.",
+  "support": "https://anuragstpl.github.io/lull/",
+  "marketing": "https://anuragstpl.github.io/lull/",
+  "privacy": "https://github.com/anuragstpl/lull-app/blob/main/PRIVACY.md",
+  "category": "HEALTH_AND_FITNESS",
+  "subcategories": [],
+  "secondary": "LIFESTYLE",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "fieldstamp": {
+  "name": "FieldStamp: GPS Map Camera",
+  "subtitle": "Stamp photos with place & time",
+  "promo": "Photos stamped with address, coordinates, time and compass bearing, organised into projects with a map and a PDF report.",
+  "keywords": "gps,map,camera,timestamp,location,geotag,site,survey,coordinates,proof,report,construction",
+  "description": "FieldStamp is a GPS camera for site visits, surveys, inspections and deliveries. Every photo gets the address, coordinates, date and time, compass direction, altitude and your note printed on it, and the same details are written into the photo's standard EXIF tags. Every feature is free: no subscription, no watermark to pay off, no locked \"pro\" stamps. One small banner keeps it that way.\n\nA STAMP YOU CAN TRUST\n• The GPS accuracy is always on screen (for example ±4 m), so you know when the fix is good\n• The address is looked up again as you move, and you can correct it; your correction sticks for that spot\n• Date and time with the time zone (GMT+05:30), and the direction the camera faced (Facing 47° NE)\n• A built-in level helps keep photos straight\n\nTHREE STAMP STYLES\n• Survey: a compact card with a compass dial\n• Minimal: one thin line along the bottom\n• Report: a full-width panel with your project name\n• Choose what is shown: address, coordinates, date and time, facing, altitude, compass, note, project name and your own logo\n• Coordinates in decimal degrees or degrees, minutes and seconds; altitude in metres or feet\n\nONE PHOTO PER SHOT, FILED BY PROJECT\n• Exactly one stamped photo per shot, saved to your Photos library in a FieldStamp album (keep the unstamped original too if you want)\n• Full-resolution photos when your phone's camera offers them\n• Add a note once and it goes on every photo until you change it\n\nREPORTS AND SHARING\n• Turn a project into a PDF site report in one tap: an index of every photo, then one photo per page with time, coordinates, direction and notes\n• Share one photo or the whole project to any chat, email or cloud storage app\n• Site map: see where each photo was taken, which way it faced and the order you walked, with distances to scale. Works offline.\n\nPRIVATE BY DESIGN\n• No account and no sign-up; we run no server\n• Your photos never leave your phone unless you share them\n• Location is used only while the camera or map is open\n\nClear, high-contrast design that is easy to read outdoors.",
+  "support": "https://anuragstpl.github.io/fieldstamp/",
+  "marketing": "https://anuragstpl.github.io/fieldstamp/",
+  "privacy": "https://github.com/anuragstpl/fieldstamp-app/blob/main/PRIVACY.md",
+  "category": "PHOTO_AND_VIDEO",
+  "subcategories": [],
+  "secondary": "PRODUCTIVITY",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "folio": {
+  "name": "Folio: EPUB & Ebook Reader",
+  "subtitle": "Read books aloud, offline",
+  "promo": "A calm EPUB and TXT reader that keeps your place, reads aloud and works offline. Your books stay on your iPhone.",
+  "keywords": "epub,ebook,reader,txt,text to speech,library,novel,offline,night mode,listen,read aloud",
+  "description": "Folio is a calm, free ebook reader for the EPUB and TXT books you already own. Open a book and it simply remembers where you were: no account, no sign-up, no store pushing you to buy, and no feature hidden behind a subscription. One small banner at the bottom keeps it free.\n\nA LIBRARY THAT GETS OUT OF THE WAY\n• Import EPUB and TXT files from the Files app, downloads or cloud storage; add several at once\n• \"Continue reading\" puts the book you are in the middle of first\n• Filter by Reading or Finished, and search your library by title or author\n• Each book shows how far you are and about how many minutes of reading are left\n• The same file is never added twice\n\nCOMFORTABLE READING\n• Real pages: swipe or tap the edges to turn\n• Four themes: White, Sepia, Dark and E-ink (no page animations, for e-ink style screens)\n• Larger or smaller text, set in Literata, a typeface made for long reading\n• The screen stays on while you read\n• A slider to jump anywhere in the book\n\nFIND YOUR WAY AROUND\n• Table of contents taken from the book itself\n• Bookmarks with one tap, listed beside the contents\n• Search the whole book and jump straight to each match\n\nREAD ALOUD\n• Folio can read the book to you with your phone's own text-to-speech voice, paragraph by paragraph. The paragraph being read is highlighted and the pages turn by themselves\n\nPRIVATE BY DESIGN\n• Your books stay on your phone; we run no server and never upload them\n• No account, no tracking of what you read\n• Works fully offline\n\nFolio opens DRM-free EPUB and plain-text files. It does not open books protected with DRM, such as purchases locked to another store's app.",
+  "support": "https://anuragstpl.github.io/folio/",
+  "marketing": "https://anuragstpl.github.io/folio/",
+  "privacy": "https://github.com/anuragstpl/folio-app/blob/main/PRIVACY.md",
+  "category": "BOOKS",
+  "subcategories": [],
+  "secondary": "EDUCATION",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "earmark": {
+  "name": "Earmark: Voice Recorder",
+  "subtitle": "Bookmark moments as you record",
+  "promo": "Record lectures and meetings, tap to bookmark the moments that matter and jump straight back to them later.",
+  "keywords": "voice memo,audio,recorder,lecture,meeting,interview,bookmark,notes,class,dictaphone,m4a",
+  "description": "Earmark is a voice recorder that marks the moments that matter. Tap the bookmark while you record a lecture, meeting or interview, and later jump straight back to it. Earmark keeps recording with the screen off or another app open, can skip long silences, and if your phone ever cuts a recording short, it rescues the sound up to that point. Every feature is free: no subscription, no account and no recording limit. One small banner keeps it that way.\n\nBOOKMARK WHILE YOU RECORD\n• One tap marks the moment: the key point of a lecture, an action item, a great idea\n• Name bookmarks, and jump between them in the player\n• Search your recordings by name, category or bookmark\n\nRECORDS WHEN IT MATTERS\n• Keeps recording with the screen off or while you use other apps\n• Pause and resume at any time\n• Skip silence: long quiet stretches aren't recorded, so playback is all content\n• Rescue: if your phone stops a recording (a crash or a flat battery), the audio up to that point is saved\n• High (48 kHz), Standard or Voice quality AAC, about 14 to 56 MB an hour\n\nPLAY BACK AND TIDY UP\n• Playback at 0.75× to 2×, and 10-second skip back\n• Trim the start and end and save a trimmed copy; the original is kept\n• Waveform with your bookmarks on it\n• Categories like Lectures, Meetings and Ideas, or your own\n• Share as an M4A audio file\n\nGOOD FOR\n• Lectures and classes, meetings and interviews\n• Voice memos, song ideas and rehearsals\n• Journalists, students, researchers and podcasters\n\nPRIVATE BY DESIGN\n• No account and no sign-up; we run no server\n• Recordings stay on your phone; nothing is uploaded or transcribed\n\nA free voice recorder, audio recorder and voice memo app.",
+  "support": "https://anuragstpl.github.io/earmark/",
+  "marketing": "https://anuragstpl.github.io/earmark/",
+  "privacy": "https://anuragstpl.github.io/earmark/privacy/",
+  "category": "PRODUCTIVITY",
+  "subcategories": [],
+  "secondary": "EDUCATION",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "grain": {
+  "name": "Grain: Retro Film Camera",
+  "subtitle": "Film stocks in the viewfinder",
+  "promo": "Pick a film stock and see the look live in the viewfinder. Full-resolution photos with grain, light leaks and a date stamp.",
+  "keywords": "vintage,retro,analog,film,camera,disposable,filter,grain,light leak,date stamp,35mm,polaroid",
+  "description": "Grain is a vintage film camera for your phone. Pick a film stock and the viewfinder shows the look live, so what you see is what you get. Every photo is developed at full resolution, with the orange date stamp of an old point-and-shoot, film grain, soft halation and the odd light leak. Every film is included: no subscription, no trial and no locked \"premium\" films. One small banner keeps it that way.\n\n24 FILM STOCKS\n• Colour negative: Gold 200, Portrait 400, Verde 400, Pastel 160, Ultra 100, Peach 200, Golden Hour, Seaside 200\n• Cine 800T tungsten film with teal shadows and a red glow around lights\n• Disposable 400 and Lomo 100 for flash-lit, punchy party photos\n• Slide film: Slide 50, Chrome 64 and the yellow-and-blue Cross 100\n• Black and white: Mono 100, Silver 400, Noir 3200, Soft 125 and Sepia 1920\n• Instant prints in colour and black and white\n• Retro digital: CCD 2004 digicam and Camcorder 90\n• Expired '98 for faded colours and heavy grain\n\nDATE STAMP, LIGHT LEAKS AND BORDERS\n• The classic orange LED date stamp, in red or yellow too, with a retro '98 year if you like\n• Light leaks: off, now and then, or on every shot\n• Borders: white, instant print, or a 35 mm film strip with sprocket holes and frame numbers\n• 3:2, 4:3 and square frames, a self-timer and flash\n\nFULL-SIZE PHOTOS, SAVED TO YOUR PHOTOS\n• Photos are developed at full resolution, not saved from the preview\n• Saved to your Photos library in a Grain album, and kept on your roll in the app\n• Rolls of 36 frames, just like film, with the frame counter on top\n• Turn the shutter sound off in settings\n\nDEVELOP PHOTOS YOU ALREADY HAVE\n• Give any picture from your Photos library a film look, with the date stamp and a border\n\nPRIVATE BY DESIGN\n• No account and no sign-up; we run no server\n• Your photos never leave your phone unless you share them\n• No location, no microphone\n\nA free film camera app for retro, aesthetic and vintage photos, with disposable camera, 35mm, instant and CCD looks.",
+  "support": "https://anuragstpl.github.io/grain/",
+  "marketing": "https://anuragstpl.github.io/grain/",
+  "privacy": "https://anuragstpl.github.io/grain/privacy/",
+  "category": "PHOTO_AND_VIDEO",
+  "subcategories": [],
+  "secondary": null,
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "inkspread": {
+  "name": "Inkspread: CBZ Comic Reader",
+  "subtitle": "Manga & comics, CBR, PDF",
+  "promo": "Put the comics and manga you already have on a shelf with covers, then read them page by page, as spreads or as a webtoon.",
+  "keywords": "cbz,cbr,cb7,manga,comic,reader,webtoon,zip,rar,7z,pdf,library,offline",
+  "description": "Inkspread is a comic and manga reader for the comics you already have. Import CBZ, CBR, CB7, ZIP, RAR, 7Z and PDF files from your phone, and Inkspread puts them on a shelf with covers, groups issues into series and remembers where you stopped. Read page by page, as two-page spreads, or as one long webtoon scroll, left to right or right to left for manga. Every feature is free: no subscription, no account and no cloud sign-up. One small banner keeps it that way.\n\nEVERY COMIC FILE YOU HAVE\n• CBZ, CBR, CB7, ZIP, RAR, 7Z and PDF\n• Password-protected archives too: Inkspread asks for the password once\n• Pages are sorted the way you'd expect: page 2 before page 10\n\nREAD THE WAY THE COMIC WAS MADE\n• Single pages, two-page spreads, or webtoon vertical scroll\n• Right-to-left mode for manga, with spreads in the right order\n• Pinch or double-tap to zoom into a panel\n• Tap the edges or swipe to turn; page thumbnails and a slider to jump anywhere\n\nA SHELF THAT KEEPS TRACK\n• Covers for every book, and issues grouped into series with their numbers\n• Continue reading from exactly where you left off\n• Filter by series, reading or unread\n• At the end of an issue, the next one in the series is one tap away\n• Rename books and mark them finished\n\nGOOD FOR\n• Comic books, graphic novels, manga, manhwa and webtoons\n• DRM-free comics from bundles, creators' stores and your own scans\n• Phones and tablets\n\nPRIVATE BY DESIGN\n• No account and no sign-up; we run no server\n• Your comics stay on your device\n\nA free CBZ reader, CBR reader and manga reader.",
+  "support": "https://anuragstpl.github.io/inkspread/",
+  "marketing": "https://anuragstpl.github.io/inkspread/",
+  "privacy": "https://anuragstpl.github.io/inkspread/privacy/",
+  "category": "BOOKS",
+  "subcategories": [],
+  "secondary": "ENTERTAINMENT",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "snowball": {
+  "name": "Snowball: Pay Off Debt Faster",
+  "subtitle": "Snowball & avalanche methods",
+  "promo": "See the date you'll be debt-free, compare the snowball and avalanche methods and log every payment. No account, no bank login.",
+  "keywords": "debt,payoff,planner,loan,credit card,budget,avalanche,calculator,debt free,tracker,interest",
+  "description": "Snowball is a debt payoff planner that shows you the day you'll be debt-free. Add your credit cards, loans and other debts with their balance, interest rate and minimum payment, set what you can pay each month, and Snowball works out the order to pay them in, month by month. Compare the snowball method with the avalanche method and see which gets you out of debt sooner and which saves more interest, or set your own order. Every feature is free: no subscription, no account and no bank login. One small banner keeps it that way.\n\nYOUR DEBT-FREE DATE, WORKED OUT\n• Enter each debt's balance, APR and minimum payment\n• Set your monthly budget: everything above the minimums goes to one debt at a time\n• See the month each debt is paid off, and the month you're completely debt-free\n• See the total interest you'll pay, and how much sooner a little extra each month gets you there\n\nSNOWBALL, AVALANCHE OR YOUR OWN ORDER\n• Debt snowball: smallest balance first, for quick wins that keep you going\n• Debt avalanche: highest interest rate first, to pay the least interest\n• Custom: put your debts in any order you like\n• Snowball and avalanche side by side: payoff date and interest for each\n\nTRACK EVERY PAYMENT\n• Log payments as you make them; balances and the plan update straight away\n• Each debt shows what to pay on it now and the month it will be paid off\n• Balance-by-year chart, down to zero\n• A little celebration each time a debt hits zero\n• Export your plan and payments to a CSV spreadsheet\n\nGOOD FOR\n• Credit card debt, personal loans, car loans, student loans, medical bills\n• Paying off debt as a couple or family\n• Anyone following the debt snowball method\n\nPRIVATE BY DESIGN\n• No account, no sign-up and no bank connection; we run no server\n• Your numbers stay on your phone\n\nA free debt payoff calculator, debt snowball and debt avalanche planner.",
+  "support": "https://anuragstpl.github.io/snowball/",
+  "marketing": "https://anuragstpl.github.io/snowball/",
+  "privacy": "https://anuragstpl.github.io/snowball/privacy/",
+  "category": "FINANCE",
+  "subcategories": [],
+  "secondary": "PRODUCTIVITY",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "stave": {
+  "name": "Stave: Sheet Music Reader",
+  "subtitle": "PDF scores on a music stand",
+  "promo": "Your sheet music on a full-screen music stand: turn pages with a tap, mark up your parts and build set lists.",
+  "keywords": "sheet music,score,pdf,setlist,musician,piano,choir,band,annotate,page turn,metronome",
+  "description": "Stave is a sheet music reader for your phone and tablet. Import your scores as PDFs or photos of the pages, and play from a full-screen music stand: tap the edge of the screen, swipe, or use a Bluetooth page-turner pedal. Make setlists for gigs, services and lessons, mark up your music with pen and highlighter, and keep a metronome on the stand. Every feature is free: no subscription, no account and no licence to buy twice. One small banner keeps it that way, and it hides while your music is on the stand.\n\nA MUSIC STAND THAT TURNS PAGES YOUR WAY\n• Tap the left or right edge, swipe, or use a Bluetooth page turner or keyboard\n• Half-page turns: the top half of the next page appears first, so you can read ahead\n• Two pages side by side when you turn your tablet sideways\n• Scroll mode for long lead sheets\n• Night mode for dark stages, and the screen stays on while you play\n\nYOUR SCORES STAY UNTOUCHED\n• PDFs and photos are copied in exactly as they are\n• Pen and highlighter notes are kept separately, so they never damage your scores and can always be erased or undone\n• Titles, composers and keys are read from file names, and you can add tags and a tempo to every song\n\nSETLISTS YOU CAN SHARE\n• Put songs in playing order, reorder them in a tap, and play straight through: the next song opens when you turn past the last page\n• Share a whole setlist with your band as one file, with every song and its notes; they open it in Stave\n• Share any single song as a PDF\n\nMETRONOME ON THE STAND\n• Clear click with an accented first beat, in 4/4, 3/4, 2/4 or 6/8\n• Tap tempo, and a tempo saved for each song\n\nGOOD FOR\n• Piano, guitar, strings, winds, choirs and worship teams\n• Gigs, rehearsals, lessons and practice\n• Lead sheets, chord charts, lyrics and classical scores\n\nPRIVATE BY DESIGN\n• No account and no sign-up; we run no server\n• Your music stays on your device unless you share it\n\nA free sheet music app, PDF score reader and setlist manager for musicians.",
+  "support": "https://anuragstpl.github.io/stave/",
+  "marketing": "https://anuragstpl.github.io/stave/",
+  "privacy": "https://anuragstpl.github.io/stave/privacy/",
+  "category": "MUSIC",
+  "subcategories": [],
+  "secondary": "EDUCATION",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "stopframe": {
+  "name": "Stopframe: Stop Motion Camera",
+  "subtitle": "Animate clay, toys & paper",
+  "promo": "Take a photo, move your figure a little, take another. Onion skin shows the last frame, and your film plays back right away.",
+  "keywords": "stop motion,animation,claymation,onion skin,frames,movie,gif,kids,brick,toys,animate,film",
+  "description": "Stopframe is a stop motion animation maker for your phone. Take a photo, move your clay, LEGO, toys or paper cut-outs a tiny bit, and take another; play it back and it moves. Onion skin shows your last frame faintly over the camera so every move lines up, and the camera's exposure and focus stay locked after the first frame, so your film doesn't flicker. Export an MP4 video with music, a looping GIF or the frames themselves. Every feature is free: no subscription, no account and no watermark on anything you make. One small banner keeps it that way.\n\nA CAMERA MADE FOR STOP MOTION\n• Onion skin: the last frame shown over the live camera, with adjustable strength\n• Steady exposure and focus after the first frame, so the light doesn't flicker\n• Grid lines, and a self-timer so your hand is out of the shot\n• Undo the last frame, and preview your film any time while you shoot\n\nEDIT FRAME BY FRAME\n• Timeline of every frame: move frames earlier or later, or delete them\n• Hold a frame for longer (up to 6×) for pauses and dramatic moments\n• 6 to 24 frames per second\n• Portrait 9:16, 4:5 for feeds, or square\n\nSHARE YOUR FILM\n• MP4 video, with music or sound from your phone if you like\n• Looping GIF\n• ZIP of all the frames for editing elsewhere\n• Saved to your Photos library in a Stopframe album, ready to share\n• No watermark, ever\n\nGOOD FOR\n• Claymation, brickfilms and LEGO animation, toy and paper cut-out animation\n• School projects and art classes\n• Product videos and fun social posts\n\nPRIVATE BY DESIGN\n• No account and no sign-up; we run no server\n• Your films stay on your phone unless you share them\n\nA free stop motion studio for clay animation, LEGO films and more.",
+  "support": "https://anuragstpl.github.io/stopframe/",
+  "marketing": "https://anuragstpl.github.io/stopframe/",
+  "privacy": "https://anuragstpl.github.io/stopframe/privacy/",
+  "category": "PHOTO_AND_VIDEO",
+  "subcategories": [],
+  "secondary": "EDUCATION",
+  "copyright": "2026 Anurag Chaurasia"
+ },
+ "tagsmith": {
+  "name": "Tagsmith: NFC Tag Writer",
+  "subtitle": "Read, write & copy NFC tags",
+  "promo": "Hold a tag to your iPhone to see what's on it, or write your own: links, Wi-Fi details, contact cards and more.",
+  "keywords": "nfc,tag,reader,writer,ntag,rfid,ndef,wifi,business card,contact,sticker,tools",
+  "description": "Tagsmith reads and writes NFC tags. Hold a tag to the back of your phone to see what's on it: links, text, Wi-Fi logins, contact cards and more, with a button to open, copy or save each one. Write your own tags in a few taps: a Wi-Fi tag for guests, a contact tag for your business card, a link for a poster or a product. Every feature is free: no subscription, no account and no limit on how many tags you write. One small banner keeps it that way.\n\nREAD ANY NFC TAG\n• See every record on a tag: links, text, Wi-Fi networks, contacts, phone numbers, emails, text messages, places and app links\n• Open a link, copy a Wi-Fi password or add a contact with one tap\n• Tag details: memory used and whether it can still be written\n\nWRITE YOUR OWN TAGS\n• Links, text, Wi-Fi (WPA2/WPA3, WEP or open), contact cards, phone, email, places and apps\n• See how much of the tag's memory your content will take before you write\n• Write the same content to many tags in a row\n• Lock a tag so it can never be changed, with a clear warning first\n• Copy a tag: read one, write the same records to another\n• Erase a tag to start again\n\nSAVED AND HISTORY\n• Save the tags you write often and write them again any time\n• Every tag you've read, in your history\n\nGOOD FOR\n• Wi-Fi tags for guests, Airbnbs, cafés and offices\n• Contact tags and digital business cards\n• Links on posters, menus, products and displays\n• Labels for shelves, boxes and equipment\n\nPRIVATE BY DESIGN\n• No account and no sign-up; we run no server\n• What you read and write stays on your phone\n\nNeeds an iPhone with NFC (iPhone 7 or later). A free NFC reader, NFC writer and NFC tag tool.",
+  "support": "https://anuragstpl.github.io/tagsmith/",
+  "marketing": "https://anuragstpl.github.io/tagsmith/",
+  "privacy": "https://anuragstpl.github.io/tagsmith/privacy/",
+  "category": "UTILITIES",
+  "subcategories": [],
+  "secondary": "PRODUCTIVITY",
+  "copyright": "2026 Anurag Chaurasia"
+ }
+}
