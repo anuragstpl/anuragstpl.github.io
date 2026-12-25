@@ -12,7 +12,7 @@ set -uo pipefail
 
 TEAM="TWNT2B8W54"
 OWNER="anuragstpl"
-ALL_APPS="tiffinrun lostproperty signalbox gullpoint walkies elevatorrush firelookout snowplow beatkeeper lull fieldstamp folio earmark grain inkspread snowball stave stopframe tagsmith"
+ALL_APPS="tiffinrun lostproperty signalbox gullpoint walkies elevatorrush firelookout snowplow beatkeeper lull fieldstamp folio earmark grain inkspread snowball stave stopframe tagsmith kept roomwright"
 ROOT="$HOME/ios-release"
 UPLOAD=0
 APPS=""
