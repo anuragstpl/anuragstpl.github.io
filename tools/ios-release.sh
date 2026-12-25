@@ -60,7 +60,7 @@ ok "${FREE_GB} GB free"
 # Xcode builds for the simulator only when the iOS platform of its own SDK is installed
 SDK_VER=$(xcrun --sdk iphonesimulator --show-sdk-version 2>/dev/null)
 SDK_MAJOR=${SDK_VER%%.*}
-if ! xcrun simctl list runtimes 2>/dev/null | grep -qE "^iOS ${SDK_MAJOR}\."; then
+if ! xcrun simctl list runtimes 2>/dev/null | grep -E "^iOS ${SDK_MAJOR}\." > /dev/null; then
   warn "The iOS ${SDK_MAJOR} simulator platform that Xcode ${SDK_VER} needs is not installed. Downloading it (about 8 GB, takes a while)…"
   xcodebuild -downloadPlatform iOS || die "Could not download it. In Xcode: Settings > Components > iOS ${SDK_MAJOR}, then run this again."
 fi
@@ -86,7 +86,7 @@ rustup target add aarch64-apple-ios "$SIM_TRIPLE" >/dev/null 2>&1
 ok "$(rustc --version)"
 
 if [ "$UPLOAD" = 1 ]; then
-  if security find-identity -v -p codesigning 2>/dev/null | grep -q "$TEAM\|Apple"; then
+  if security find-identity -v -p codesigning 2>/dev/null | grep "$TEAM\|Apple" > /dev/null; then
     ok "signing identities found in the keychain"
   else
     warn "No signing certificate yet. That's fine if Xcode > Settings > Accounts is signed in: Xcode creates one."
