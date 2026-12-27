@@ -20,6 +20,20 @@ die()  { printf "\n\033[31m✗ %s\033[0m\n" "$*"; exit 1; }
 rm -rf "$OUT"; mkdir -p "$OUT" "$ROOT/repos"
 caffeinate -dimsu -w $$ &
 
+# the same tools ios-release.sh sets up: Homebrew, Rust (cargo), xcodegen, node
+for p in /opt/homebrew/bin/brew /usr/local/bin/brew; do [ -x "$p" ] && eval "$("$p" shellenv)" && break; done
+[ -f "$HOME/.cargo/env" ] && . "$HOME/.cargo/env"
+export PATH="$HOME/.cargo/bin:$PATH"
+command -v brew >/dev/null 2>&1 || die "Homebrew is needed (https://brew.sh)."
+for tool in xcodegen node git; do command -v $tool >/dev/null 2>&1 || brew install $tool >/dev/null || die "brew install $tool failed"; done
+if ! command -v cargo >/dev/null 2>&1; then
+  warn "installing Rust"
+  curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y >/dev/null || die "Rust install failed"
+  . "$HOME/.cargo/env"
+fi
+rustup target add aarch64-apple-ios >/dev/null 2>&1
+ok "$(cargo --version), node $(node -v)"
+
 bold "1/5  Finding the iPhone \"$DEVNAME\""
 xcrun devicectl list devices --json-output "$OUT/devices.json" > "$OUT/devices.txt" 2>&1
 UDID=$(python3 - "$OUT/devices.json" "$DEVNAME" <<'PY'
