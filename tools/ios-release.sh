@@ -129,7 +129,8 @@ for app in $APPS; do
   # the generated project starts with Tauri's default icon: put the app's own icon set in
   if ! { npm ci && rm -rf src-tauri/gen/apple && npm run tauri ios init -- --ci \
          && cp src-tauri/icons/ios/*.png "$ICONSET/" \
-         && ruby scripts/ios-add-admob.rb && (cd src-tauri/gen/apple && xcodegen generate); } > "$log-prep.log" 2>&1; then
+         && ruby "$( [ -f scripts/ios-setup.rb ] && echo scripts/ios-setup.rb || echo scripts/ios-add-admob.rb )" \
+         && (cd src-tauri/gen/apple && xcodegen generate); } > "$log-prep.log" 2>&1; then
     warn "project setup failed — see $log-prep.log"; why "$log-prep.log"
     printf "%-13s %-6s %-9s %s\n" $app FAIL - "setup failed (logs/$app-prep.log)" >> "$SUMMARY"; continue
   fi
@@ -163,9 +164,12 @@ for app in $APPS; do
 
   # ---- release build + upload ---------------------------------------------
   if [ "$UPLOAD" = 1 ] && [ "$SIM" = "PASS" ]; then
-    # CFBundleVersion must go up with every upload: 1.0.YYMMDDHH (three integers, as Apple requires)
+    # CFBundleVersion must go up with every upload: 1.0.YYMMDDHH (three integers, as Apple requires).
+    # Apps that set one build number for both stores (scripts/version.mjs) keep theirs, so the
+    # App Store build matches the Play build of the same commit.
     VER=$(node -p "require('./src-tauri/tauri.conf.json').version")
-    BV="${VER%.*}.$(date +%y%m%d%H)"
+    BV=$(node -p "const c=require('./src-tauri/tauri.conf.json'); (c.bundle && c.bundle.android && c.bundle.android.versionCode && c.bundle.iOS && c.bundle.iOS.bundleVersion) || ''")
+    [ -n "$BV" ] || BV="${VER%.*}.$(date +%y%m%d%H)"
     node -e "const f='./src-tauri/tauri.conf.json',c=require(f);c.bundle=c.bundle||{};c.bundle.iOS=c.bundle.iOS||{};c.bundle.iOS.bundleVersion='$BV';c.bundle.iOS.developmentTeam='$TEAM';require('fs').writeFileSync(f,JSON.stringify(c,null,2))"
     rm -rf src-tauri/gen/apple/build
     if APPLE_DEVELOPMENT_TEAM="$TEAM" npm run tauri ios build -- --export-method app-store-connect --ci > "$log-release.log" 2>&1 \

@@ -61,7 +61,7 @@ cd "$repo" || die "no code folder"; ok "code at $(git rev-parse --short HEAD)"
 ICONSET=src-tauri/gen/apple/Assets.xcassets/AppIcon.appiconset
 { npm ci && rm -rf src-tauri/gen/apple && npm run tauri ios init -- --ci \
   && cp src-tauri/icons/ios/*.png "$ICONSET/" \
-  && ruby scripts/ios-add-admob.rb && (cd src-tauri/gen/apple && xcodegen generate); } > "$OUT/prep.log" 2>&1 \
+  && ruby "$( [ -f scripts/ios-setup.rb ] && echo scripts/ios-setup.rb || echo scripts/ios-add-admob.rb )" && (cd src-tauri/gen/apple && xcodegen generate); } > "$OUT/prep.log" 2>&1 \
   || { tail -20 "$OUT/prep.log"; die "project setup failed (log: $OUT/prep.log)"; }
 ok "Xcode project ready"
 
