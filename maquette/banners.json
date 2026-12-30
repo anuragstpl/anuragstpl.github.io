@@ -1,19 +1,69 @@
 {
-  "rotate": 10,
+  "rotate": 12,
   "banners": [
     {
-      "title": "TEST BANNER",
-      "text": "IF YOU SEE THIS, THE FEED WORKS",
-      "url": "https://anuragstpl.github.io/",
-      "bg": "#B7262F",
+      "title": "MAQUETTE STUDIO",
+      "text": "WATCH A CITY DRAW ITSELF",
+      "url": "https://youtube.com/shorts/wnwqM2HAk-E",
+      "image": "https://anuragstpl.github.io/maquette/banners/maquette-studio.jpg",
+      "bg": "#2F3F63",
+      "fg": "#F6F1E6"
+    },
+    {
+      "title": "TIFFIN RUN",
+      "text": "A MUMBAI DABBAWALA GAME",
+      "url": "https://anuragstpl.github.io/tiffinrun/",
+      "image": "https://anuragstpl.github.io/maquette/banners/tiffinrun.jpg",
+      "bg": "#C23B27",
       "fg": "#FFFFFF"
     },
     {
-      "title": "MAQUETTE STUDIO",
-      "text": "MAKE A CITY OF YOUR OWN",
-      "url": "https://github.com/anuragstpl/maquette-studio",
-      "bg": "#2F3F63",
-      "fg": "#F6F1E6"
+      "title": "STATION TYCOON",
+      "text": "BUILD THE BUSIEST STATION",
+      "url": "https://anuragstpl.github.io/stationtycoon/",
+      "image": "https://anuragstpl.github.io/maquette/banners/stationtycoon.jpg",
+      "bg": "#C8372D",
+      "fg": "#FFFFFF"
+    },
+    {
+      "title": "ROOMWRIGHT",
+      "text": "FLOOR PLANS IN 3D, FREE",
+      "url": "https://anuragstpl.github.io/roomwright/",
+      "image": "https://anuragstpl.github.io/maquette/banners/roomwright.jpg",
+      "bg": "#2F5BEA",
+      "fg": "#FFFFFF"
+    },
+    {
+      "title": "PACK IT 3D",
+      "text": "FIT EVERY PIECE IN THE BOX",
+      "url": "https://anuragstpl.github.io/packit/",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg",
+      "bg": "#E2582B",
+      "fg": "#FFFFFF"
+    },
+    {
+      "title": "SIGNAL BOX",
+      "text": "A CALM RAILWAY PUZZLE",
+      "url": "https://anuragstpl.github.io/signalbox/",
+      "image": "https://anuragstpl.github.io/maquette/banners/signalbox.jpg",
+      "bg": "#0F1E36",
+      "fg": "#F4EFE4"
+    },
+    {
+      "title": "FIELDSTAMP",
+      "text": "GPS STAMPS ON SITE PHOTOS",
+      "url": "https://anuragstpl.github.io/fieldstamp/",
+      "image": "https://anuragstpl.github.io/maquette/banners/fieldstamp.jpg",
+      "bg": "#29261A",
+      "fg": "#F4EFE4"
+    },
+    {
+      "title": "LULL",
+      "text": "MIX YOUR OWN SLEEP SOUND",
+      "url": "https://anuragstpl.github.io/lull/",
+      "image": "https://anuragstpl.github.io/maquette/banners/lull.jpg",
+      "bg": "#1D1D2D",
+      "fg": "#ECEBF5"
     }
   ]
 }
