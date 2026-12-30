@@ -1,0 +1,19 @@
+{
+  "rotate": 10,
+  "banners": [
+    {
+      "title": "TEST BANNER",
+      "text": "IF YOU SEE THIS, THE FEED WORKS",
+      "url": "https://anuragstpl.github.io/",
+      "bg": "#B7262F",
+      "fg": "#FFFFFF"
+    },
+    {
+      "title": "MAQUETTE STUDIO",
+      "text": "MAKE A CITY OF YOUR OWN",
+      "url": "https://github.com/anuragstpl/maquette-studio",
+      "bg": "#2F3F63",
+      "fg": "#F6F1E6"
+    }
+  ]
+}
