@@ -1,0 +1,104 @@
+{
+ "packit": [
+  {
+   "name": "1-1-title.png",
+   "size": 548337,
+   "md5": "9d7e62d8a4b9d6e4bce57935912a57aa",
+   "url": "https://anuragstpl.github.io/tools/appstore/packit/1-1-title.png"
+  },
+  {
+   "name": "2-2-suitcase.png",
+   "size": 783468,
+   "md5": "240fbb55b876dddae33c0f5677d4bd27",
+   "url": "https://anuragstpl.github.io/tools/appstore/packit/2-2-suitcase.png"
+  },
+  {
+   "name": "3-3-packed.png",
+   "size": 479375,
+   "md5": "74d6308fe960ddb2026d0b118f9b6022",
+   "url": "https://anuragstpl.github.io/tools/appstore/packit/3-3-packed.png"
+  },
+  {
+   "name": "4-4-daily.png",
+   "size": 771843,
+   "md5": "ac100786bc6240e4f5b07fa78f7b5687",
+   "url": "https://anuragstpl.github.io/tools/appstore/packit/4-4-daily.png"
+  },
+  {
+   "name": "5-5-levels.png",
+   "size": 322603,
+   "md5": "1bd6e002fcf883d62707b62e4ff3564f",
+   "url": "https://anuragstpl.github.io/tools/appstore/packit/5-5-levels.png"
+  },
+  {
+   "name": "6-6-boot.png",
+   "size": 780537,
+   "md5": "ef4df86ea696787a648b510310afddff",
+   "url": "https://anuragstpl.github.io/tools/appstore/packit/6-6-boot.png"
+  }
+ ],
+ "sinkhole": [
+  {
+   "name": "1-1-title.png",
+   "size": 325216,
+   "md5": "51fcea07aa298389e39ddc09cea84949",
+   "url": "https://anuragstpl.github.io/tools/appstore/sinkhole/1-1-title.png"
+  },
+  {
+   "name": "2-2-street.png",
+   "size": 568570,
+   "md5": "0b2db73cd56b7aa212abb436b0e3a69a",
+   "url": "https://anuragstpl.github.io/tools/appstore/sinkhole/2-2-street.png"
+  },
+  {
+   "name": "3-3-downtown.png",
+   "size": 640681,
+   "md5": "7351a874f3727624dc72119088f6e63d",
+   "url": "https://anuragstpl.github.io/tools/appstore/sinkhole/3-3-downtown.png"
+  },
+  {
+   "name": "4-4-result.png",
+   "size": 339453,
+   "md5": "43710629c782f8767f851f5b91a41c7b",
+   "url": "https://anuragstpl.github.io/tools/appstore/sinkhole/4-4-result.png"
+  },
+  {
+   "name": "5-5-towns.png",
+   "size": 114824,
+   "md5": "562f1b8ccb6d54a636a0dac916b476b4",
+   "url": "https://anuragstpl.github.io/tools/appstore/sinkhole/5-5-towns.png"
+  },
+  {
+   "name": "6-6-upgrades.png",
+   "size": 278735,
+   "md5": "9ff9589e6cf1d0857497a880d21736ce",
+   "url": "https://anuragstpl.github.io/tools/appstore/sinkhole/6-6-upgrades.png"
+  }
+ ],
+ "stationtycoon": [
+  {
+   "name": "1-1-title.png",
+   "size": 672479,
+   "md5": "83353f7b6aa63b9c1b5d609bbcfa6adb",
+   "url": "https://anuragstpl.github.io/tools/appstore/stationtycoon/1-1-title.png"
+  },
+  {
+   "name": "2-2-trains.png",
+   "size": 686755,
+   "md5": "f49a4664b45491403956c5d4acc6f0dd",
+   "url": "https://anuragstpl.github.io/tools/appstore/stationtycoon/2-2-trains.png"
+  },
+  {
+   "name": "3-3-stalls.png",
+   "size": 693959,
+   "md5": "be67865eb6c0fa7c56f1f345f3e111b0",
+   "url": "https://anuragstpl.github.io/tools/appstore/stationtycoon/3-3-stalls.png"
+  },
+  {
+   "name": "4-4-move.png",
+   "size": 613529,
+   "md5": "3ee07cb737174054f5eef7a46b4cc856",
+   "url": "https://anuragstpl.github.io/tools/appstore/stationtycoon/4-4-move.png"
+  }
+ ]
+}
