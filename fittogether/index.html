@@ -306,7 +306,7 @@ footer a{color:var(--muted)}
       b.setAttribute('aria-label',(on?'Cheered ':'Cheer ')+n);
       b.classList.remove('pop'); void b.offsetWidth; if(on) b.classList.add('pop');
       cheered=on?cheered.concat(n):cheered.filter(function(x){return x!==n});
-      toast.innerHTML=cheered.length?'You cheered <b>'+cheered.join(', ')+'</b>. They\u2019ll see it in the app.':'Tap a heart to cheer someone on.';
+      toast.innerHTML=cheered.length?'You cheered <b>'+cheered.join(', ')+'</b>. In the app, they see your cheer right away.':'Tap a heart to cheer someone on.';
     });
   });
 })();
