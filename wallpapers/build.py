@@ -155,7 +155,7 @@ def page(mode):
  <details class="faq"><summary>How do I get the wallpapers after I pay?</summary><p>Payhip shows your download right after payment and emails you the link.</p></details>
  <details class="faq"><summary>Will it slow my computer down?</summary><p>It's drawn live at 30 frames a second instead of playing a large video file. Lively and Wallpaper Engine can also pause it while you use a full-screen app.</p></details>
  <details class="faq"><summary>Does it work on a Mac?</summary><p>Yes, through Plash, a free Mac app that shows a web page as your wallpaper. There isn't a separate Mac app yet.</p></details>
- <details class="faq"><summary>Can I buy through Digistore24 instead?</summary><p>Yes: <a href="buy/">the same packs on Digistore24</a>.</p></details>
+ <details class="faq"><summary>Can I buy through Digistore24 instead?</summary><p>Yes: <a href="https://wallpapers.mohalla.shop/">the same packs on Digistore24</a>.</p></details>
  <details class="faq"><summary>Who do I ask?</summary><p>Write to anuraginsg@gmail.com.</p></details>
 </section>
 """
@@ -183,6 +183,6 @@ def page(mode):
     tail = (DS_BADGE + '\n' if ds else '') + '</body></html>\n'
     return head + top + hero + feats + packs + inside + custom + faq + foot + tail
 
-open(os.path.join(HERE, 'buy', 'index.html'), 'w').write(page('ds'))
+open(os.path.join(HERE, 'buy', 'index.html'), 'w').write('<!doctype html><meta charset="utf-8"><title>Living City Wallpapers</title><meta http-equiv="refresh" content="0; url=https://wallpapers.mohalla.shop/"><link rel="canonical" href="https://wallpapers.mohalla.shop/"><p><a href="https://wallpapers.mohalla.shop/">Living City Wallpapers on Digistore24</a></p>\n')
 open(os.path.join(HERE, 'index.html'), 'w').write(page('store'))
 print('written')
