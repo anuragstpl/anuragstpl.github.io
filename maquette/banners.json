@@ -2,12 +2,28 @@
   "rotate": 12,
   "banners": [
     {
+      "title": "PACK IT 3D",
+      "text": "FIT EVERY PIECE. CLOSE THE LID.",
+      "url": "https://play.google.com/store/apps/details?id=com.anuragstpl.packit",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg?v=2",
+      "bg": "#E2582B",
+      "fg": "#FFFFFF"
+    },
+    {
       "title": "MAQUETTE STUDIO",
       "text": "WATCH A CITY DRAW ITSELF",
       "url": "https://youtube.com/shorts/wnwqM2HAk-E",
       "image": "https://anuragstpl.github.io/maquette/banners/maquette-studio.jpg",
       "bg": "#2F3F63",
       "fg": "#F6F1E6"
+    },
+    {
+      "title": "PACK IT 3D",
+      "text": "FIT EVERY PIECE. CLOSE THE LID.",
+      "url": "https://play.google.com/store/apps/details?id=com.anuragstpl.packit",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg?v=2",
+      "bg": "#E2582B",
+      "fg": "#FFFFFF"
     },
     {
       "title": "TIFFIN RUN",
@@ -18,11 +34,27 @@
       "fg": "#FFFFFF"
     },
     {
+      "title": "PACK IT 3D",
+      "text": "FIT EVERY PIECE. CLOSE THE LID.",
+      "url": "https://play.google.com/store/apps/details?id=com.anuragstpl.packit",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg?v=2",
+      "bg": "#E2582B",
+      "fg": "#FFFFFF"
+    },
+    {
       "title": "STATION TYCOON",
       "text": "BUILD THE BUSIEST STATION",
       "url": "https://anuragstpl.github.io/stationtycoon/",
       "image": "https://anuragstpl.github.io/maquette/banners/stationtycoon.jpg",
       "bg": "#C8372D",
+      "fg": "#FFFFFF"
+    },
+    {
+      "title": "PACK IT 3D",
+      "text": "FIT EVERY PIECE. CLOSE THE LID.",
+      "url": "https://play.google.com/store/apps/details?id=com.anuragstpl.packit",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg?v=2",
+      "bg": "#E2582B",
       "fg": "#FFFFFF"
     },
     {
@@ -35,9 +67,9 @@
     },
     {
       "title": "PACK IT 3D",
-      "text": "FIT EVERY PIECE IN THE BOX",
-      "url": "https://anuragstpl.github.io/packit/",
-      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg",
+      "text": "FIT EVERY PIECE. CLOSE THE LID.",
+      "url": "https://play.google.com/store/apps/details?id=com.anuragstpl.packit",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg?v=2",
       "bg": "#E2582B",
       "fg": "#FFFFFF"
     },
@@ -50,12 +82,28 @@
       "fg": "#F4EFE4"
     },
     {
+      "title": "PACK IT 3D",
+      "text": "FIT EVERY PIECE. CLOSE THE LID.",
+      "url": "https://play.google.com/store/apps/details?id=com.anuragstpl.packit",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg?v=2",
+      "bg": "#E2582B",
+      "fg": "#FFFFFF"
+    },
+    {
       "title": "FIELDSTAMP",
       "text": "GPS STAMPS ON SITE PHOTOS",
       "url": "https://anuragstpl.github.io/fieldstamp/",
       "image": "https://anuragstpl.github.io/maquette/banners/fieldstamp.jpg",
       "bg": "#29261A",
       "fg": "#F4EFE4"
+    },
+    {
+      "title": "PACK IT 3D",
+      "text": "FIT EVERY PIECE. CLOSE THE LID.",
+      "url": "https://play.google.com/store/apps/details?id=com.anuragstpl.packit",
+      "image": "https://anuragstpl.github.io/maquette/banners/packit.jpg?v=2",
+      "bg": "#E2582B",
+      "fg": "#FFFFFF"
     },
     {
       "title": "LULL",
