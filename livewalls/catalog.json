@@ -1,0 +1,688 @@
+{
+ "version": 1,
+ "base": "https://anuragstpl.github.io/livewalls/",
+ "unlockAll": "unlock_all",
+ "customOrder": "custom_order",
+ "sections": [
+  {
+   "id": "india",
+   "title": "India",
+   "blurb": "Ten Indian cities, day and night. One is free.",
+   "pack": "pack_india",
+   "walls": [
+    {
+     "id": "mumbai",
+     "title": "Mumbai",
+     "subtitle": "India",
+     "free": true,
+     "day": "v/mumbai_d.mp4",
+     "night": "v/mumbai_n.mp4",
+     "thumb": "t/mumbai.jpg",
+     "thumbNight": "t/mumbai_n.jpg"
+    },
+    {
+     "id": "delhi",
+     "title": "Delhi",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/delhi_d.mp4",
+     "night": "v/delhi_n.mp4",
+     "thumb": "t/delhi.jpg",
+     "thumbNight": "t/delhi_n.jpg"
+    },
+    {
+     "id": "kolkata",
+     "title": "Kolkata",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/kolkata_d.mp4",
+     "night": "v/kolkata_n.mp4",
+     "thumb": "t/kolkata.jpg",
+     "thumbNight": "t/kolkata_n.jpg"
+    },
+    {
+     "id": "chennai",
+     "title": "Chennai",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/chennai_d.mp4",
+     "night": "v/chennai_n.mp4",
+     "thumb": "t/chennai.jpg",
+     "thumbNight": "t/chennai_n.jpg"
+    },
+    {
+     "id": "bengaluru",
+     "title": "Bengaluru",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/bengaluru_d.mp4",
+     "night": "v/bengaluru_n.mp4",
+     "thumb": "t/bengaluru.jpg",
+     "thumbNight": "t/bengaluru_n.jpg"
+    },
+    {
+     "id": "hyderabad",
+     "title": "Hyderabad",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/hyderabad_d.mp4",
+     "night": "v/hyderabad_n.mp4",
+     "thumb": "t/hyderabad.jpg",
+     "thumbNight": "t/hyderabad_n.jpg"
+    },
+    {
+     "id": "jaipur",
+     "title": "Jaipur",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/jaipur_d.mp4",
+     "night": "v/jaipur_n.mp4",
+     "thumb": "t/jaipur.jpg",
+     "thumbNight": "t/jaipur_n.jpg"
+    },
+    {
+     "id": "agra",
+     "title": "Agra",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/agra_d.mp4",
+     "night": "v/agra_n.mp4",
+     "thumb": "t/agra.jpg",
+     "thumbNight": "t/agra_n.jpg"
+    },
+    {
+     "id": "varanasi",
+     "title": "Varanasi",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/varanasi_d.mp4",
+     "night": "v/varanasi_n.mp4",
+     "thumb": "t/varanasi.jpg",
+     "thumbNight": "t/varanasi_n.jpg"
+    },
+    {
+     "id": "lucknow",
+     "title": "Lucknow",
+     "subtitle": "India",
+     "free": false,
+     "day": "v/lucknow_d.mp4",
+     "night": "v/lucknow_n.mp4",
+     "thumb": "t/lucknow.jpg",
+     "thumbNight": "t/lucknow_n.jpg"
+    }
+   ]
+  },
+  {
+   "id": "usa",
+   "title": "USA",
+   "blurb": "Ten American cities, day and night. One is free.",
+   "pack": "pack_usa",
+   "walls": [
+    {
+     "id": "newyork",
+     "title": "New York",
+     "subtitle": "USA",
+     "free": true,
+     "day": "v/newyork_d.mp4",
+     "night": "v/newyork_n.mp4",
+     "thumb": "t/newyork.jpg",
+     "thumbNight": "t/newyork_n.jpg"
+    },
+    {
+     "id": "losangeles",
+     "title": "Los Angeles",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/losangeles_d.mp4",
+     "night": "v/losangeles_n.mp4",
+     "thumb": "t/losangeles.jpg",
+     "thumbNight": "t/losangeles_n.jpg"
+    },
+    {
+     "id": "chicago",
+     "title": "Chicago",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/chicago_d.mp4",
+     "night": "v/chicago_n.mp4",
+     "thumb": "t/chicago.jpg",
+     "thumbNight": "t/chicago_n.jpg"
+    },
+    {
+     "id": "sanfrancisco",
+     "title": "San Francisco",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/sanfrancisco_d.mp4",
+     "night": "v/sanfrancisco_n.mp4",
+     "thumb": "t/sanfrancisco.jpg",
+     "thumbNight": "t/sanfrancisco_n.jpg"
+    },
+    {
+     "id": "lasvegas",
+     "title": "Las Vegas",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/lasvegas_d.mp4",
+     "night": "v/lasvegas_n.mp4",
+     "thumb": "t/lasvegas.jpg",
+     "thumbNight": "t/lasvegas_n.jpg"
+    },
+    {
+     "id": "miami",
+     "title": "Miami",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/miami_d.mp4",
+     "night": "v/miami_n.mp4",
+     "thumb": "t/miami.jpg",
+     "thumbNight": "t/miami_n.jpg"
+    },
+    {
+     "id": "washington",
+     "title": "Washington",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/washington_d.mp4",
+     "night": "v/washington_n.mp4",
+     "thumb": "t/washington.jpg",
+     "thumbNight": "t/washington_n.jpg"
+    },
+    {
+     "id": "seattle",
+     "title": "Seattle",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/seattle_d.mp4",
+     "night": "v/seattle_n.mp4",
+     "thumb": "t/seattle.jpg",
+     "thumbNight": "t/seattle_n.jpg"
+    },
+    {
+     "id": "boston",
+     "title": "Boston",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/boston_d.mp4",
+     "night": "v/boston_n.mp4",
+     "thumb": "t/boston.jpg",
+     "thumbNight": "t/boston_n.jpg"
+    },
+    {
+     "id": "neworleans",
+     "title": "New Orleans",
+     "subtitle": "USA",
+     "free": false,
+     "day": "v/neworleans_d.mp4",
+     "night": "v/neworleans_n.mp4",
+     "thumb": "t/neworleans.jpg",
+     "thumbNight": "t/neworleans_n.jpg"
+    }
+   ]
+  },
+  {
+   "id": "australia",
+   "title": "Australia",
+   "blurb": "Ten Australian cities, day and night. One is free.",
+   "pack": "pack_australia",
+   "walls": [
+    {
+     "id": "melbourne",
+     "title": "Melbourne",
+     "subtitle": "Australia",
+     "free": true,
+     "day": "v/melbourne_d.mp4",
+     "night": "v/melbourne_n.mp4",
+     "thumb": "t/melbourne.jpg",
+     "thumbNight": "t/melbourne_n.jpg"
+    },
+    {
+     "id": "sydney",
+     "title": "Sydney",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/sydney_d.mp4",
+     "night": "v/sydney_n.mp4",
+     "thumb": "t/sydney.jpg",
+     "thumbNight": "t/sydney_n.jpg"
+    },
+    {
+     "id": "brisbane",
+     "title": "Brisbane",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/brisbane_d.mp4",
+     "night": "v/brisbane_n.mp4",
+     "thumb": "t/brisbane.jpg",
+     "thumbNight": "t/brisbane_n.jpg"
+    },
+    {
+     "id": "perth",
+     "title": "Perth",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/perth_d.mp4",
+     "night": "v/perth_n.mp4",
+     "thumb": "t/perth.jpg",
+     "thumbNight": "t/perth_n.jpg"
+    },
+    {
+     "id": "adelaide",
+     "title": "Adelaide",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/adelaide_d.mp4",
+     "night": "v/adelaide_n.mp4",
+     "thumb": "t/adelaide.jpg",
+     "thumbNight": "t/adelaide_n.jpg"
+    },
+    {
+     "id": "canberra",
+     "title": "Canberra",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/canberra_d.mp4",
+     "night": "v/canberra_n.mp4",
+     "thumb": "t/canberra.jpg",
+     "thumbNight": "t/canberra_n.jpg"
+    },
+    {
+     "id": "hobart",
+     "title": "Hobart",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/hobart_d.mp4",
+     "night": "v/hobart_n.mp4",
+     "thumb": "t/hobart.jpg",
+     "thumbNight": "t/hobart_n.jpg"
+    },
+    {
+     "id": "darwin",
+     "title": "Darwin",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/darwin_d.mp4",
+     "night": "v/darwin_n.mp4",
+     "thumb": "t/darwin.jpg",
+     "thumbNight": "t/darwin_n.jpg"
+    },
+    {
+     "id": "goldcoast",
+     "title": "Gold Coast",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/goldcoast_d.mp4",
+     "night": "v/goldcoast_n.mp4",
+     "thumb": "t/goldcoast.jpg",
+     "thumbNight": "t/goldcoast_n.jpg"
+    },
+    {
+     "id": "cairns",
+     "title": "Cairns",
+     "subtitle": "Australia",
+     "free": false,
+     "day": "v/cairns_d.mp4",
+     "night": "v/cairns_n.mp4",
+     "thumb": "t/cairns.jpg",
+     "thumbNight": "t/cairns_n.jpg"
+    }
+   ]
+  },
+  {
+   "id": "canada",
+   "title": "Canada",
+   "blurb": "Ten Canadian cities, day and night. One is free.",
+   "pack": "pack_canada",
+   "walls": [
+    {
+     "id": "toronto",
+     "title": "Toronto",
+     "subtitle": "Canada",
+     "free": true,
+     "day": "v/toronto_d.mp4",
+     "night": "v/toronto_n.mp4",
+     "thumb": "t/toronto.jpg",
+     "thumbNight": "t/toronto_n.jpg"
+    },
+    {
+     "id": "vancouver",
+     "title": "Vancouver",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/vancouver_d.mp4",
+     "night": "v/vancouver_n.mp4",
+     "thumb": "t/vancouver.jpg",
+     "thumbNight": "t/vancouver_n.jpg"
+    },
+    {
+     "id": "montreal",
+     "title": "Montreal",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/montreal_d.mp4",
+     "night": "v/montreal_n.mp4",
+     "thumb": "t/montreal.jpg",
+     "thumbNight": "t/montreal_n.jpg"
+    },
+    {
+     "id": "quebeccity",
+     "title": "Quebec City",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/quebeccity_d.mp4",
+     "night": "v/quebeccity_n.mp4",
+     "thumb": "t/quebeccity.jpg",
+     "thumbNight": "t/quebeccity_n.jpg"
+    },
+    {
+     "id": "ottawa",
+     "title": "Ottawa",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/ottawa_d.mp4",
+     "night": "v/ottawa_n.mp4",
+     "thumb": "t/ottawa.jpg",
+     "thumbNight": "t/ottawa_n.jpg"
+    },
+    {
+     "id": "calgary",
+     "title": "Calgary",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/calgary_d.mp4",
+     "night": "v/calgary_n.mp4",
+     "thumb": "t/calgary.jpg",
+     "thumbNight": "t/calgary_n.jpg"
+    },
+    {
+     "id": "edmonton",
+     "title": "Edmonton",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/edmonton_d.mp4",
+     "night": "v/edmonton_n.mp4",
+     "thumb": "t/edmonton.jpg",
+     "thumbNight": "t/edmonton_n.jpg"
+    },
+    {
+     "id": "winnipeg",
+     "title": "Winnipeg",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/winnipeg_d.mp4",
+     "night": "v/winnipeg_n.mp4",
+     "thumb": "t/winnipeg.jpg",
+     "thumbNight": "t/winnipeg_n.jpg"
+    },
+    {
+     "id": "halifax",
+     "title": "Halifax",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/halifax_d.mp4",
+     "night": "v/halifax_n.mp4",
+     "thumb": "t/halifax.jpg",
+     "thumbNight": "t/halifax_n.jpg"
+    },
+    {
+     "id": "victoria",
+     "title": "Victoria",
+     "subtitle": "Canada",
+     "free": false,
+     "day": "v/victoria_d.mp4",
+     "night": "v/victoria_n.mp4",
+     "thumb": "t/victoria.jpg",
+     "thumbNight": "t/victoria_n.jpg"
+    }
+   ]
+  },
+  {
+   "id": "malaysia",
+   "title": "Malaysia",
+   "blurb": "Ten Malaysian cities, day and night. One is free.",
+   "pack": "pack_malaysia",
+   "walls": [
+    {
+     "id": "kualalumpur",
+     "title": "Kuala Lumpur",
+     "subtitle": "Malaysia",
+     "free": true,
+     "day": "v/kualalumpur_d.mp4",
+     "night": "v/kualalumpur_n.mp4",
+     "thumb": "t/kualalumpur.jpg",
+     "thumbNight": "t/kualalumpur_n.jpg"
+    },
+    {
+     "id": "georgetown",
+     "title": "George Town",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/georgetown_d.mp4",
+     "night": "v/georgetown_n.mp4",
+     "thumb": "t/georgetown.jpg",
+     "thumbNight": "t/georgetown_n.jpg"
+    },
+    {
+     "id": "malacca",
+     "title": "Malacca",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/malacca_d.mp4",
+     "night": "v/malacca_n.mp4",
+     "thumb": "t/malacca.jpg",
+     "thumbNight": "t/malacca_n.jpg"
+    },
+    {
+     "id": "johorbahru",
+     "title": "Johor Bahru",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/johorbahru_d.mp4",
+     "night": "v/johorbahru_n.mp4",
+     "thumb": "t/johorbahru.jpg",
+     "thumbNight": "t/johorbahru_n.jpg"
+    },
+    {
+     "id": "ipoh",
+     "title": "Ipoh",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/ipoh_d.mp4",
+     "night": "v/ipoh_n.mp4",
+     "thumb": "t/ipoh.jpg",
+     "thumbNight": "t/ipoh_n.jpg"
+    },
+    {
+     "id": "kotakinabalu",
+     "title": "Kota Kinabalu",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/kotakinabalu_d.mp4",
+     "night": "v/kotakinabalu_n.mp4",
+     "thumb": "t/kotakinabalu.jpg",
+     "thumbNight": "t/kotakinabalu_n.jpg"
+    },
+    {
+     "id": "kuching",
+     "title": "Kuching",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/kuching_d.mp4",
+     "night": "v/kuching_n.mp4",
+     "thumb": "t/kuching.jpg",
+     "thumbNight": "t/kuching_n.jpg"
+    },
+    {
+     "id": "putrajaya",
+     "title": "Putrajaya",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/putrajaya_d.mp4",
+     "night": "v/putrajaya_n.mp4",
+     "thumb": "t/putrajaya.jpg",
+     "thumbNight": "t/putrajaya_n.jpg"
+    },
+    {
+     "id": "shahalam",
+     "title": "Shah Alam",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/shahalam_d.mp4",
+     "night": "v/shahalam_n.mp4",
+     "thumb": "t/shahalam.jpg",
+     "thumbNight": "t/shahalam_n.jpg"
+    },
+    {
+     "id": "kotabharu",
+     "title": "Kota Bharu",
+     "subtitle": "Malaysia",
+     "free": false,
+     "day": "v/kotabharu_d.mp4",
+     "night": "v/kotabharu_n.mp4",
+     "thumb": "t/kotabharu.jpg",
+     "thumbNight": "t/kotabharu_n.jpg"
+    }
+   ]
+  },
+  {
+   "id": "indonesia",
+   "title": "Indonesia",
+   "blurb": "Ten Indonesian cities, day and night. One is free.",
+   "pack": "pack_indonesia",
+   "walls": [
+    {
+     "id": "jakarta",
+     "title": "Jakarta",
+     "subtitle": "Indonesia",
+     "free": true,
+     "day": "v/jakarta_d.mp4",
+     "night": "v/jakarta_n.mp4",
+     "thumb": "t/jakarta.jpg",
+     "thumbNight": "t/jakarta_n.jpg"
+    },
+    {
+     "id": "surabaya",
+     "title": "Surabaya",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/surabaya_d.mp4",
+     "night": "v/surabaya_n.mp4",
+     "thumb": "t/surabaya.jpg",
+     "thumbNight": "t/surabaya_n.jpg"
+    },
+    {
+     "id": "bandung",
+     "title": "Bandung",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/bandung_d.mp4",
+     "night": "v/bandung_n.mp4",
+     "thumb": "t/bandung.jpg",
+     "thumbNight": "t/bandung_n.jpg"
+    },
+    {
+     "id": "yogyakarta",
+     "title": "Yogyakarta",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/yogyakarta_d.mp4",
+     "night": "v/yogyakarta_n.mp4",
+     "thumb": "t/yogyakarta.jpg",
+     "thumbNight": "t/yogyakarta_n.jpg"
+    },
+    {
+     "id": "denpasar",
+     "title": "Denpasar",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/denpasar_d.mp4",
+     "night": "v/denpasar_n.mp4",
+     "thumb": "t/denpasar.jpg",
+     "thumbNight": "t/denpasar_n.jpg"
+    },
+    {
+     "id": "medan",
+     "title": "Medan",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/medan_d.mp4",
+     "night": "v/medan_n.mp4",
+     "thumb": "t/medan.jpg",
+     "thumbNight": "t/medan_n.jpg"
+    },
+    {
+     "id": "semarang",
+     "title": "Semarang",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/semarang_d.mp4",
+     "night": "v/semarang_n.mp4",
+     "thumb": "t/semarang.jpg",
+     "thumbNight": "t/semarang_n.jpg"
+    },
+    {
+     "id": "makassar",
+     "title": "Makassar",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/makassar_d.mp4",
+     "night": "v/makassar_n.mp4",
+     "thumb": "t/makassar.jpg",
+     "thumbNight": "t/makassar_n.jpg"
+    },
+    {
+     "id": "malang",
+     "title": "Malang",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/malang_d.mp4",
+     "night": "v/malang_n.mp4",
+     "thumb": "t/malang.jpg",
+     "thumbNight": "t/malang_n.jpg"
+    },
+    {
+     "id": "bogor",
+     "title": "Bogor",
+     "subtitle": "Indonesia",
+     "free": false,
+     "day": "v/bogor_d.mp4",
+     "night": "v/bogor_n.mp4",
+     "thumb": "t/bogor.jpg",
+     "thumbNight": "t/bogor_n.jpg"
+    }
+   ]
+  },
+  {
+   "id": "sports",
+   "title": "Sports",
+   "blurb": "Cricket grounds, football derbies and marathon mornings, full of fans.",
+   "pack": "pack_sports",
+   "coming": true,
+   "walls": []
+  },
+  {
+   "id": "health",
+   "title": "Health",
+   "blurb": "Morning yoga in the park, runners on the seafront, a calm walk to start the day.",
+   "pack": "pack_health",
+   "coming": true,
+   "walls": []
+  },
+  {
+   "id": "stories",
+   "title": "Stories",
+   "blurb": "Little stories that play out on your screen: a chai stall, a school day, a monsoon evening.",
+   "pack": "pack_stories",
+   "coming": true,
+   "walls": []
+  },
+  {
+   "id": "events",
+   "title": "Events & functions",
+   "blurb": "Weddings, birthdays, Diwali, Eid, Christmas and New Year, drawn as living scenes.",
+   "pack": "pack_events",
+   "coming": true,
+   "walls": []
+  }
+ ]
+}
