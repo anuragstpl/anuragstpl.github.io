@@ -1,0 +1,302 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>FitTogether admin</title>
+<link rel="icon" href="/fittogether/img/favicon-32.png">
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-display:swap;src:url('/fonts/bricolage-grotesque-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url('/fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url('/fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;font-display:swap;src:url('/fonts/inter-latin-700-normal.woff2') format('woff2')}
+:root{--teal:#0e6b66;--teal-soft:#e3f3f0;--sun:#ffd166;--sun-soft:#fff3d6;--coral:#ff8a66;--coral-soft:#ffe9e2;--bg:#fbf8f3;--ink:#16302e;--muted:#5a6b69;--card:#fff;--line:#ebe4d8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.5 Inter,system-ui,sans-serif}
+h1,h2{font-family:'Bricolage Grotesque',Inter,sans-serif;letter-spacing:-.02em;line-height:1.1;margin:0}
+h1{font-size:28px}h2{font-size:20px}
+.wrap{max-width:980px;margin:0 auto;padding:20px 20px 80px}
+header{display:flex;align-items:center;gap:12px;margin-bottom:18px}
+header .grow{flex:1}
+.tabs{display:flex;gap:6px;background:#f0e9de;padding:4px;border-radius:14px;width:max-content}
+.tabs button{border:0;background:none;padding:8px 16px;border-radius:10px;font-weight:700;color:var(--muted);cursor:pointer}
+.tabs button[aria-pressed=true]{background:#fff;color:var(--ink)}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px}
+.list{display:flex;flex-direction:column;gap:10px;margin-top:14px}
+.item{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:start}
+.item img,.item .ph{width:64px;height:64px;border-radius:12px;object-fit:cover;background:#f6f1e9}
+.item .body{min-width:0}
+.item .title{font-weight:700}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.chip{font-size:12px;font-weight:700;padding:3px 8px;border-radius:999px;background:#f6f1e9;color:var(--muted)}
+.chip.on{background:var(--teal-soft);color:var(--teal)}
+.chip.off{background:var(--coral-soft);color:#8a3a26}
+.actions{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+button.b{height:38px;padding:0 14px;border-radius:10px;border:1.5px solid var(--line);background:#fff;font-weight:700;cursor:pointer;color:var(--ink)}
+button.b.primary{background:var(--teal);border-color:var(--teal);color:#fff}
+button.b.danger{color:#b23c1f}
+button.b:disabled{opacity:.5}
+label{display:flex;flex-direction:column;gap:4px;font-weight:600;font-size:13px;color:var(--muted)}
+input,textarea,select{font:inherit;color:inherit;border:1.5px solid var(--line);border-radius:10px;padding:9px 11px;background:#fff}
+textarea{min-height:76px;resize:vertical}
+.form{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.form .full{grid-column:1/-1}
+.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.muted{color:var(--muted)}.small{font-size:13px}
+.note{background:var(--sun-soft);border-radius:14px;padding:12px 14px;font-size:14px}
+.err{background:var(--coral-soft);color:#8a3a26;border-radius:12px;padding:10px 12px}
+dialog{border:0;border-radius:20px;padding:20px;max-width:640px;width:calc(100% - 32px)}
+dialog::backdrop{background:rgba(22,48,46,.35)}
+.sign{max-width:420px;margin:12vh auto 0}
+@media (max-width:640px){.form{grid-template-columns:1fr}.item{grid-template-columns:1fr}.actions{justify-content:flex-start}}
+</style>
+</head>
+<body>
+<div class="wrap" id="app"><p class="muted">Loading…</p></div>
+
+<dialog id="dlg"><form method="dialog" id="dlg-form"></form></dialog>
+
+<script type="module">
+// FitTogether admin: the health tip library and recommended products. Anyone can open this
+// page, but only emails listed in the database's public.admins table can change anything:
+// the database checks it on every write (row-level security), not this page.
+import { createClient } from "https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm";
+
+const sb = createClient("https://myxeshejmwzcrrgolxer.supabase.co", "sb_publishable_3TJoc_pJlyMhnll0vfWTEA_Rf51RbyK");
+const CATS = [["hydration", "Electrolytes & hydration"], ["protein", "Protein powders"], ["supplements", "Vitamins & supplements"], ["equipment", "Fitness equipment"], ["food", "Healthy food"], ["gut_health", "Gut health"], ["accessories", "Accessories"]];
+const TOPICS = ["weight_loss", "fat_burning", "blood_sugar", "intermittent_fasting", "gut_health", "nutrition", "muscle_building", "sleep", "hydration", "recovery", "metabolism"];
+const GOALS = [["lose", "Lose weight"], ["burn_fat", "Burn fat"], ["toned", "Get toned"], ["build_muscle", "Build muscle"], ["strong", "Get stronger"], ["firmness", "Body firmness"], ["run", "Run"], ["move", "Move every day"], ["blood_sugar", "Lower blood sugar"], ["ease", "Ease pain"], ["energy", "More energy"]];
+const DIETS = [["intermittent_fasting", "Intermittent fasting"], ["keto", "Keto"], ["paleo", "Paleo"], ["low_sugar", "Low sugar"], ["sugar_free", "Sugar-free"], ["vegan", "Vegan"], ["vegetarian", "Vegetarian"]];
+const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+const app = document.getElementById("app");
+let tab = "tips";
+let tips = [];
+let products = [];
+let email = "";
+
+function fail(e) {
+  const m = e?.message ?? String(e);
+  alert(/row-level security|permission denied/i.test(m) ? "This account can't make changes. Ask for admin access." : m);
+}
+function must(r) {
+  if (r.error) throw r.error;
+  return r.data;
+}
+
+// ---- sign in -----------------------------------------------------------------------------
+async function start() {
+  const { data } = await sb.auth.getSession();
+  if (!data.session) return signIn();
+  const ok = must(await sb.rpc("is_admin"));
+  if (!ok) {
+    app.innerHTML = `<div class="sign card"><h1>No admin access</h1><p class="muted">${esc(data.session.user.email)} isn't an admin. Admins are added in the database (public.admins).</p><button class="b" id="out">Sign out</button></div>`;
+    document.getElementById("out").onclick = async () => (await sb.auth.signOut(), signIn());
+    return;
+  }
+  email = data.session.user.email;
+  await load();
+}
+
+function signIn(step = "email", msg = "") {
+  app.innerHTML = `<div class="sign card">
+    <h1>FitTogether admin</h1>
+    <p class="muted">Sign in with your email. We'll send you a 6-digit code.</p>
+    ${msg ? `<p class="err">${esc(msg)}</p>` : ""}
+    ${step === "email"
+      ? `<label>Email<input id="em" type="email" autocomplete="email" value="${esc(email)}"></label><p><button class="b primary" id="send">Send code</button></p>`
+      : `<label>Code from the email<input id="code" inputmode="numeric" autocomplete="one-time-code" maxlength="8"></label><p class="row"><button class="b primary" id="verify">Sign in</button><button class="b" id="back">Use another email</button></p>`}
+  </div>`;
+  if (step === "email") {
+    document.getElementById("send").onclick = async () => {
+      email = document.getElementById("em").value.trim().toLowerCase();
+      const r = await sb.auth.signInWithOtp({ email, options: { shouldCreateUser: false } });
+      if (r.error) return signIn("email", r.error.message);
+      signIn("code");
+    };
+  } else {
+    document.getElementById("back").onclick = () => signIn("email");
+    document.getElementById("verify").onclick = async () => {
+      const token = document.getElementById("code").value.trim();
+      const r = await sb.auth.verifyOtp({ email, token, type: "email" });
+      if (r.error) return signIn("code", "That code didn't work. Check it, or ask for a new one.");
+      start();
+    };
+  }
+}
+
+// ---- data --------------------------------------------------------------------------------
+async function load() {
+  [tips, products] = await Promise.all([
+    sb.from("health_tips").select("*").order("sort").order("created_at").then(must),
+    sb.from("resources").select("*").order("sort").order("name").then(must),
+  ]);
+  render();
+}
+
+function render() {
+  app.innerHTML = `
+    <header><div class="grow"><h1>FitTogether admin</h1><div class="small muted">Signed in as ${esc(email)} · <a href="#" id="out">Sign out</a></div></div></header>
+    <div class="tabs" role="group"><button data-tab="tips" aria-pressed="${tab === "tips"}">Health tips (${tips.length})</button><button data-tab="products" aria-pressed="${tab === "products"}">Recommended products (${products.length})</button></div>
+    ${tab === "tips" ? renderTips() : renderProducts()}`;
+  document.getElementById("out").onclick = async (e) => (e.preventDefault(), await sb.auth.signOut(), signIn());
+  app.querySelectorAll("[data-tab]").forEach((b) => (b.onclick = () => ((tab = b.dataset.tab), render())));
+  app.querySelectorAll("[data-act]").forEach((b) => (b.onclick = () => act(b.dataset.act, b.dataset.id).catch(fail)));
+}
+
+function renderTips() {
+  return `
+    <div class="note" style="margin-top:14px">Tips show in the app as <b>"Did you know?"</b> followed by the tip. Keep them evidence-based, avoid medical claims and guaranteed results, and publish only once reviewed. Tips that match someone's goals or diet are shown to them more often; diet-tagged tips (like fasting) are only shown to people on that diet.</div>
+    <p class="row" style="margin-top:14px"><button class="b primary" data-act="new-tip">+ New tip</button></p>
+    <div class="list">${tips.map((t, i) => {
+      const prod = products.find((p) => p.id === t.resource_id);
+      return `<div class="card item"><div style="font-weight:800;color:var(--muted);width:28px">${i + 1}</div>
+        <div class="body"><div class="title">${esc(t.body)}</div>
+          <div class="chips">${t.published ? `<span class="chip on">Published</span>` : `<span class="chip off">Draft</span>`}${(t.topics ?? []).map((x) => `<span class="chip">${esc(x.replace(/_/g, " "))}</span>`).join("")}${(t.goals ?? []).map((x) => `<span class="chip">goal: ${esc(x)}</span>`).join("")}${(t.diets ?? []).map((x) => `<span class="chip">diet: ${esc(x)}</span>`).join("")}</div>
+          ${t.resource_id || t.resource_category ? `<div class="small muted" style="margin-top:6px">Recommended resource: ${esc(t.resource_label || "")} → ${esc(prod ? prod.name : CATS.find(([k]) => k === t.resource_category)?.[1] ?? "")}</div>` : ""}</div>
+        <div class="actions"><button class="b" data-act="up-tip" data-id="${t.id}" ${i === 0 ? "disabled" : ""} aria-label="Move up">↑</button><button class="b" data-act="down-tip" data-id="${t.id}" ${i === tips.length - 1 ? "disabled" : ""} aria-label="Move down">↓</button><button class="b" data-act="pub-tip" data-id="${t.id}">${t.published ? "Unpublish" : "Publish"}</button><button class="b" data-act="edit-tip" data-id="${t.id}">Edit</button><button class="b danger" data-act="del-tip" data-id="${t.id}">Remove</button></div>
+      </div>`;
+    }).join("") || `<p class="muted">No tips yet.</p>`}</div>`;
+}
+
+function renderProducts() {
+  return `
+    <div class="note" style="margin-top:14px">Products appear in the app under <b>Recommended resources</b>, with a disclosure that links may be affiliate links. Only published products are shown. The order here is the order in the app.</div>
+    <p class="row" style="margin-top:14px"><button class="b primary" data-act="new-prod">+ New product</button></p>
+    <div class="list">${products.map((p, i) => `<div class="card item">
+        ${p.image_url ? `<img src="${esc(p.image_url)}" alt="">` : `<span class="ph"></span>`}
+        <div class="body"><div class="title">${esc(p.name)}</div>
+          <div class="small muted">${esc(CATS.find(([k]) => k === p.category)?.[1] ?? p.category)}${p.discount_code ? ` · code ${esc(p.discount_code)}` : ""}</div>
+          ${p.description ? `<div class="small" style="margin-top:4px">${esc(p.description)}</div>` : ""}
+          <div class="chips">${p.published ? `<span class="chip on">Published</span>` : `<span class="chip off">Draft</span>`}${p.affiliate_url ? `<a class="chip" href="${esc(p.affiliate_url)}" target="_blank" rel="noopener sponsored">Link ↗</a>` : `<span class="chip off">No link</span>`}</div></div>
+        <div class="actions"><button class="b" data-act="up-prod" data-id="${p.id}" ${i === 0 ? "disabled" : ""} aria-label="Move up">↑</button><button class="b" data-act="down-prod" data-id="${p.id}" ${i === products.length - 1 ? "disabled" : ""} aria-label="Move down">↓</button><button class="b" data-act="pub-prod" data-id="${p.id}">${p.published ? "Unpublish" : "Publish"}</button><button class="b" data-act="edit-prod" data-id="${p.id}">Edit</button><button class="b danger" data-act="del-prod" data-id="${p.id}">Remove</button></div>
+      </div>`).join("") || `<p class="muted">No products yet.</p>`}</div>`;
+}
+
+// ---- actions -----------------------------------------------------------------------------
+async function reorder(table, list, id, dir) {
+  const i = list.findIndex((x) => x.id === id);
+  const j = i + dir;
+  if (i < 0 || j < 0 || j >= list.length) return;
+  const moved = [...list];
+  [moved[i], moved[j]] = [moved[j], moved[i]];
+  // Write every row's position so the order is exact even after deletions.
+  for (let k = 0; k < moved.length; k++) {
+    if (moved[k].sort !== k) must(await sb.from(table).update({ sort: k, updated_at: new Date().toISOString() }).eq("id", moved[k].id));
+  }
+  await load();
+}
+
+async function act(a, id) {
+  const tip = tips.find((t) => t.id === id);
+  const prod = products.find((p) => p.id === id);
+  if (a === "new-tip" || a === "edit-tip") return tipForm(tip);
+  if (a === "new-prod" || a === "edit-prod") return prodForm(prod);
+  if (a === "up-tip" || a === "down-tip") return reorder("health_tips", tips, id, a === "up-tip" ? -1 : 1);
+  if (a === "up-prod" || a === "down-prod") return reorder("resources", products, id, a === "up-prod" ? -1 : 1);
+  if (a === "pub-tip") {
+    must(await sb.from("health_tips").update({ published: !tip.published, updated_at: new Date().toISOString() }).eq("id", id));
+    return load();
+  }
+  if (a === "pub-prod") {
+    if (!prod.published && !prod.affiliate_url && !confirm("This product has no link. Publish anyway?")) return;
+    must(await sb.from("resources").update({ published: !prod.published, updated_at: new Date().toISOString() }).eq("id", id));
+    return load();
+  }
+  if (a === "del-tip" && confirm("Remove this tip for good?")) {
+    must(await sb.from("health_tips").delete().eq("id", id));
+    return load();
+  }
+  if (a === "del-prod" && confirm(`Remove "${prod.name}" for good? Tips that point to it will point to its category instead.`)) {
+    must(await sb.from("resources").delete().eq("id", id));
+    return load();
+  }
+}
+
+const dlg = document.getElementById("dlg");
+const form = document.getElementById("dlg-form");
+const checks = (name, opts, on) => `<div class="chips">${opts.map(([k, l]) => `<label style="flex-direction:row;align-items:center;gap:6px;font-weight:600"><input type="checkbox" name="${name}" value="${k}" ${on?.includes(k) ? "checked" : ""}>${esc(l)}</label>`).join("")}</div>`;
+const picked = (name) => [...form.querySelectorAll(`input[name=${name}]:checked`)].map((x) => x.value);
+
+function tipForm(t) {
+  form.innerHTML = `<h2>${t ? "Edit tip" : "New tip"}</h2>
+    <div class="form" style="margin-top:12px">
+      <label class="full">Did you know… <textarea name="body" maxlength="400" required placeholder="Eating more fiber can help stabilize your blood sugar.">${esc(t?.body ?? "")}</textarea></label>
+      <div class="full"><div class="small muted" style="font-weight:600">Topics</div>${checks("topics", TOPICS.map((x) => [x, x.replace(/_/g, " ")]), t?.topics)}</div>
+      <div class="full"><div class="small muted" style="font-weight:600">Show more to people with these goals</div>${checks("goals", GOALS, t?.goals)}</div>
+      <div class="full"><div class="small muted" style="font-weight:600">Only for people on these diets (leave empty for everyone)</div>${checks("diets", DIETS, t?.diets)}</div>
+      <label>Recommended resource: a product<select name="resource_id"><option value="">None</option>${products.map((p) => `<option value="${p.id}" ${t?.resource_id === p.id ? "selected" : ""}>${esc(p.name)}</option>`).join("")}</select></label>
+      <label>…or a category<select name="resource_category"><option value="">None</option>${CATS.map(([k, l]) => `<option value="${k}" ${t?.resource_category === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>
+      <label class="full">Link text<input name="resource_label" maxlength="80" value="${esc(t?.resource_label ?? "")}" placeholder="View our recommended electrolytes"></label>
+      <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" name="published" ${t?.published ? "checked" : ""}>Reviewed and published</label>
+    </div>
+    <p class="row" style="margin-top:16px;justify-content:flex-end"><button class="b" value="cancel">Cancel</button><button class="b primary" id="save" type="button">Save tip</button></p>`;
+  form.querySelector("#save").onclick = async () => {
+    const body = form.body.value.trim().replace(/^did you know( that)?\s*/i, "");
+    if (body.length < 10) return alert("Write the tip (at least 10 characters).");
+    const row = {
+      body: body.charAt(0).toUpperCase() + body.slice(1),
+      topics: picked("topics"), goals: picked("goals"), diets: picked("diets"),
+      resource_id: form.resource_id.value || null, resource_category: form.resource_category.value || null,
+      resource_label: form.resource_label.value.trim() || null, published: form.published.checked, updated_at: new Date().toISOString(),
+    };
+    try {
+      if (t) must(await sb.from("health_tips").update(row).eq("id", t.id));
+      else must(await sb.from("health_tips").insert({ ...row, sort: tips.length }));
+      dlg.close();
+      await load();
+    } catch (e) { fail(e); }
+  };
+  dlg.showModal();
+}
+
+function prodForm(p) {
+  form.innerHTML = `<h2>${p ? "Edit product" : "New product"}</h2>
+    <div class="form" style="margin-top:12px">
+      <label>Name<input name="name" maxlength="80" required value="${esc(p?.name ?? "")}"></label>
+      <label>Category<select name="category">${CATS.map(([k, l]) => `<option value="${k}" ${p?.category === k ? "selected" : ""}>${esc(l)}</option>`).join("")}</select></label>
+      <label class="full">Description<textarea name="description" maxlength="600">${esc(p?.description ?? "")}</textarea></label>
+      <label class="full">Affiliate link (https://…)<input name="affiliate_url" type="url" value="${esc(p?.affiliate_url ?? "")}"></label>
+      <label>Discount code<input name="discount_code" maxlength="40" value="${esc(p?.discount_code ?? "")}"></label>
+      <label>Image (PNG, JPG or WebP, up to 2 MB)<input name="image" type="file" accept="image/png,image/jpeg,image/webp"></label>
+      ${p?.image_url ? `<div class="full row"><img src="${esc(p.image_url)}" alt="" style="width:64px;height:64px;border-radius:12px;object-fit:cover"><label style="flex-direction:row;align-items:center;gap:6px"><input type="checkbox" name="drop_image">Remove image</label></div>` : ""}
+      <label class="full" style="flex-direction:row;align-items:center;gap:8px"><input type="checkbox" name="published" ${p?.published ? "checked" : ""}>Published</label>
+    </div>
+    <p class="row" style="margin-top:16px;justify-content:flex-end"><button class="b" value="cancel">Cancel</button><button class="b primary" id="save" type="button">Save product</button></p>`;
+  form.querySelector("#save").onclick = async (e) => {
+    const btn = e.currentTarget;
+    const name = form.name.value.trim();
+    const url = form.affiliate_url.value.trim();
+    if (!name) return alert("Add a name.");
+    if (url && !/^https:\/\//.test(url)) return alert("Links must start with https://");
+    btn.disabled = true;
+    try {
+      let image_url = p?.image_url ?? null;
+      if (form.drop_image?.checked) image_url = null;
+      const file = form.image.files[0];
+      if (file) {
+        if (file.size > 2 * 1024 * 1024) throw new Error("Images can be up to 2 MB.");
+        const ext = { "image/png": "png", "image/jpeg": "jpg", "image/webp": "webp" }[file.type];
+        if (!ext) throw new Error("Use a PNG, JPG or WebP image.");
+        const path = `${crypto.randomUUID()}.${ext}`;
+        must(await sb.storage.from("resources").upload(path, file, { contentType: file.type, upsert: false }));
+        image_url = sb.storage.from("resources").getPublicUrl(path).data.publicUrl;
+      }
+      const row = {
+        name, category: form.category.value, description: form.description.value.trim(),
+        affiliate_url: url || null, discount_code: form.discount_code.value.trim() || null,
+        image_url, published: form.published.checked, updated_at: new Date().toISOString(),
+      };
+      if (p) must(await sb.from("resources").update(row).eq("id", p.id));
+      else must(await sb.from("resources").insert({ ...row, sort: products.length }));
+      dlg.close();
+      await load();
+    } catch (err) { fail(err); } finally { btn.disabled = false; }
+  };
+  dlg.showModal();
+}
+
+start().catch((e) => (app.innerHTML = `<p class="err">${esc(e.message ?? e)}</p>`));
+</script>
+</body>
+</html>
