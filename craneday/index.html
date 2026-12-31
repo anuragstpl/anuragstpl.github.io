@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Crane Day: free tower building game for Android</title>
+<meta name="description" content="Swing each floor on the crane, tap to drop it, and build the tower straight.">
+<link rel="canonical" href="https://anuragstpl.github.io/craneday/">
+<link rel="icon" href="img/favicon-32.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Crane Day: free tower building game for Android">
+<meta property="og:description" content="Swing each floor on the crane, tap to drop it, and build the tower straight."><meta property="og:url" content="https://anuragstpl.github.io/craneday/">
+<meta property="og:image" content="https://anuragstpl.github.io/craneday/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<script type='application/ld+json'>{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Crane Day: Tower Builder", "operatingSystem": "Android", "applicationCategory": "GameApplication", "description": "Swing each floor on the crane, tap to drop it, and build the tower straight.", "url": "https://anuragstpl.github.io/craneday/", "image": "https://anuragstpl.github.io/craneday/img/icon-512.png", "installUrl": "https://play.google.com/store/apps/details?id=com.anuragstpl.craneday", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "USD"}, "publisher": {"@type": "Organization", "name": "AIPATH DIGINEXT PRIVATE LIMITED"}}</script>
+<style>@font-face{font-family:'Fredoka';font-weight:400;font-display:swap;src:url('/fonts/fredoka-latin-400-normal.woff2') format('woff2')}@font-face{font-family:'Fredoka';font-weight:600;font-display:swap;src:url('/fonts/fredoka-latin-600-normal.woff2') format('woff2')}@font-face{font-family:'Fredoka';font-weight:700;font-display:swap;src:url('/fonts/fredoka-latin-700-normal.woff2') format('woff2')}
+:root{--bg:#e6f2fa;--bg2:#cfe7f5;--ink:#1e2a3a;--muted:#566578;--acc:#ff7a1a;--acc-ink:#ffffff;--card:#ffffff;--line:#c5dceb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 'Fredoka',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--acc)}.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:18px 0;font-size:15px}.top a{color:var(--muted);text-decoration:none}
+h1,h2,h3{font-family:'Fredoka',Georgia,serif;font-weight:700;letter-spacing:-.02em;line-height:1.1;margin:0}
+.hero{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:40px 0 56px}
+.brand{display:flex;gap:16px;align-items:center;margin-bottom:28px}.brand img{width:64px;height:64px;border-radius:22%}
+.brand b{display:block;font-family:'Fredoka',serif;font-size:24px;line-height:1.1}.brand span{color:var(--muted);font-size:15px}
+.hero h1{font-size:clamp(38px,5.4vw,60px)}.lead{color:var(--muted);font-size:20px;margin:18px 0 28px}
+.play{display:inline-flex;align-items:center;gap:12px;background:var(--acc);color:var(--acc-ink);font-weight:700;font-size:18px;
+ padding:15px 26px;border-radius:999px;text-decoration:none}.play:before{content:'';border-style:solid;border-width:8px 0 8px 13px;border-color:transparent transparent transparent var(--acc-ink)}
+.note{color:var(--muted);font-size:14px;margin-top:14px}
+.phone{justify-self:center;width:min(300px,80vw);border-radius:38px;padding:9px;background:#0b0b0e;box-shadow:0 30px 70px rgba(0,0,0,0.2)}
+.phone img{display:block;width:100%;height:auto;border-radius:30px}
+.shots{display:flex;gap:18px;overflow-x:auto;padding:6px 0 18px;scroll-snap-type:x mandatory}
+.shots img{flex:none;width:230px;height:auto;border-radius:22px;border:1px solid var(--line);scroll-snap-align:start}
+section{padding:40px 0}section h2{font-size:clamp(28px,3.6vw,38px);margin-bottom:22px}
+.feats{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:1fr 1fr;gap:14px 28px}
+.feats li{position:relative;padding-left:36px}.feats li:before{content:'\2713';position:absolute;left:0;top:1px;width:24px;height:24px;border-radius:50%;
+ background:var(--acc);color:var(--acc-ink);font-size:14px;font-weight:700;display:flex;align-items:center;justify-content:center}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px}
+.was{color:var(--muted);text-decoration:line-through;margin:0 0 8px}.now{font-weight:700;margin:0}
+.about{max-width:760px}.about h3{font-size:21px;margin:26px 0 8px}.about ul{padding-left:22px;margin:0}.about p{margin:12px 0}
+footer{border-top:1px solid var(--line);margin-top:30px;padding:28px 0 44px;color:var(--muted);font-size:14px}
+footer a{color:var(--muted)}
+@media(max-width:760px){.hero{grid-template-columns:1fr}.feats{grid-template-columns:1fr}}</style>
+</head><body>
+<div class="wrap">
+<div class="top"><a href="/">&larr; All apps</a><a href="https://play.google.com/store/apps/details?id=com.anuragstpl.craneday">Google Play</a></div>
+<div class="hero">
+ <div>
+  <div class="brand"><img src="img/icon-192.png" alt="" width="64" height="64"><div><b>Crane Day</b><span>Tower Builder</span></div></div>
+  <h1>Drop it perfect. Build it tall.</h1>
+  <p class="lead">A tower crane swings each new floor on its cable. Tap to drop it square and top out the building.</p>
+  <a class="play" href="https://play.google.com/store/apps/details?id=com.anuragstpl.craneday&referrer=utm_source%3Dwebsite" data-base="https://play.google.com/store/apps/details?id=com.anuragstpl.craneday">Free on Google Play</a>
+  <p class="note">Android · Free · No in-app purchases · No account</p>
+ </div>
+ <div class="phone"><img src="img/1-title.webp" alt="Crane Day on a phone" width="282" height="454"></div>
+</div>
+<div class="shots"><img src='img/1-title.webp' alt='Crane Day screen' width='270' height='435' loading='lazy'><img src='img/2-building.webp' alt='Crane Day screen' width='270' height='435' loading='lazy'><img src='img/3-deco.webp' alt='Crane Day screen' width='270' height='435' loading='lazy'><img src='img/4-hotel.webp' alt='Crane Day screen' width='270' height='435' loading='lazy'><img src='img/5-skyhigh.webp' alt='Crane Day screen' width='270' height='435' loading='lazy'><img src='img/6-results.webp' alt='Crane Day screen' width='270' height='435' loading='lazy'></div>
+<section><h2>A day on the site</h2><ul class="feats"><li>Tap to drop the swinging floor</li><li>Perfect drops snap square</li><li>Lean too far and the top topples</li><li>Brick mill, flats, offices, deco, a hotel and a tower</li><li>Sky High: the endless tower</li><li>A steadier cable, spare hard hats and a magnet</li></ul></section>
+<section><h2>What's different</h2><div class="cards"><div class='card'><p class='was'>Lives and energy timers</p><p class='now'>Play as long as you like: no lives, no timers</p></div><div class='card'><p class='was'>Pay-to-win boosts</p><p class='now'>No in-app purchases at all</p></div><div class='card'><p class='was'>Ads in the middle of play</p><p class='now'>No ads while you play; a banner on menus only</p></div></div></section>
+<section class="about"><h2>About Crane Day</h2><p>Crane Day is a tower-building game. A tower crane swings a new floor back and forth on its cable: tap to drop it. Land it square on the floor below and it snaps in as a perfect drop. Land it off-centre and the overhang is all the next floor has to stand on. Lean too far and the top of the tower topples.</p>
+<h3>How it works</h3>
+<ul><li>Tap to drop the floor swinging on the cable</li><li>Perfect drops snap square and keep the tower straight</li><li>Off-centre floors make the tower lean</li><li>Lean too far and the top falls, costing a hard hat</li><li>Reach the site&#x27;s target height to top out and move the residents in</li></ul>
+<h3>A new building on every site</h3>
+<ul><li>Brick mill, pastel flats, glass offices, deco, a hotel and a tower</li><li>More swing, more speed, sliding floors and wind as you go</li><li>Finished towers stand on the skyline behind the next site</li><li>Sky High is the endless tower: no target, just your record</li></ul>
+<h3>Stars, coins and upgrades</h3>
+<ul><li>Three stars: top out, lose no hard hats, and make half your drops perfect</li><li>Earn coins from the residents you move in</li><li>Buy a steadier cable, spare hard hats and a magnet for wider perfect drops</li></ul>
+<h3>Free, fair ads</h3>
+<ul><li>Free to play, with no in-app purchases</li><li>A small banner on the home screens only, never while you build</li><li>Watch an optional video for more hard hats or double coins</li><li>An occasional full-screen ad between sites, never in the first three</li></ul>
+<p>No account and no sign-up. Works offline. Your progress stays on your phone.</p></section>
+<section><a class="play" href="https://play.google.com/store/apps/details?id=com.anuragstpl.craneday&referrer=utm_source%3Dwebsite" data-base="https://play.google.com/store/apps/details?id=com.anuragstpl.craneday">Free on Google Play</a></section>
+<footer>
+ <p>More free apps: <a href='/beatkeeper/'>Beatkeeper</a> · <a href='/lull/'>Lull</a> · <a href='/fieldstamp/'>FieldStamp</a> · <a href='/folio/'>Folio</a> · <a href='/grain/'>Grain</a> · <a href='/stave/'>Stave</a> · <a href='/snowball/'>Snowball</a> · <a href='/inkspread/'>Inkspread</a> · <a href='/tagsmith/'>Tagsmith</a> · <a href='/stopframe/'>Stopframe</a> · <a href='/earmark/'>Earmark</a> · <a href='/kept/'>Kept</a> · <a href='/roomwright/'>Roomwright</a> · <a href='/trailkeeper/'>Trailkeeper</a> · <a href='/tiffinrun/'>Tiffin Run</a> · <a href='/gullpoint/'>Keeper of Gull Point</a> · <a href='/lostproperty/'>Lost Property</a> · <a href='/walkies/'>Walkies</a> · <a href='/signalbox/'>Signal Box</a> · <a href='/elevatorrush/'>Elevator Rush</a> · <a href='/firelookout/'>Fire Lookout</a> · <a href='/snowplow/'>Snowplow Night</a> · <a href='/packit/'>Pack It 3D</a> · <a href='/sinkhole/'>Sinkhole City</a> · <a href='/stationtycoon/'>Station Tycoon</a> · <a href='/patang/'>Patang</a> · <a href='/rangoli/'>Daily Rangoli</a> · <a href='/demolition/'>Demolition Crew</a> · <a href='/pocketkoi/'>Pocket Koi</a> · <a href='/deepdig/'>Deep Dig</a></p>
+ <p><a href="/craneday/privacy/">Privacy policy</a> · <a href="https://github.com/anuragstpl/craneday-app/issues">Report a problem or suggest a feature</a></p>
+ <p>© 2026 AIPATH DIGINEXT PRIVATE LIMITED. Google Play is a trademark of Google LLC.</p>
+</footer>
+</div>
+<script>
+(function () {
+  var p = new URLSearchParams(location.search), r = [];
+  ['utm_source', 'utm_medium', 'utm_campaign', 'utm_content'].forEach(function (k) { if (p.get(k)) r.push(k + '=' + p.get(k)); });
+  if (!p.get('utm_source')) r.unshift('utm_source=website');
+  document.querySelectorAll('a.play').forEach(function (a) {
+    a.href = a.getAttribute('data-base') + '&referrer=' + encodeURIComponent(r.join('&'));
+  });
+})();
+</script>
+</body></html>
