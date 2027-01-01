@@ -1,0 +1,314 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>FitTogether: get fit with your friends</title>
+<meta name="description" content="Start a crew with friends, plan workouts together and see each other's day. FitTogether fits your meals and moves around your health. Free, with no ads.">
+<link rel="canonical" href="https://anuragstpl.github.io/fittogether/">
+<link rel="icon" href="/fittogether/img/favicon-32.png">
+<meta property="og:type" content="website"><meta property="og:title" content="FitTogether: get fit with your friends">
+<meta property="og:description" content="Start a crew, plan workouts together and see each other's day. Free on Android.">
+<meta property="og:url" content="https://anuragstpl.github.io/fittogether/">
+<meta property="og:image" content="https://anuragstpl.github.io/fittogether/img/og.png"><meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#0b4a47">
+<link rel="preload" href="/fonts/bricolage-grotesque-latin-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:'Bricolage Grotesque';font-weight:700;font-display:swap;src:url('/fonts/bricolage-grotesque-latin-700-normal.woff2') format('woff2')}
+@font-face{font-family:'Bricolage Grotesque';font-weight:800;font-display:swap;src:url('/fonts/bricolage-grotesque-latin-800-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:400;font-display:swap;src:url('/fonts/inter-latin-400-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:600;font-display:swap;src:url('/fonts/inter-latin-600-normal.woff2') format('woff2')}
+@font-face{font-family:'Inter';font-weight:700;font-display:swap;src:url('/fonts/inter-latin-700-normal.woff2') format('woff2')}
+:root{
+  --deep:#0b4a47; --teal:#0e6b66; --sun:#ffd166; --coral:#ff8a66; --mint:#8fe3c8;
+  --paper:#fbf8f3; --sand:#f1ebe1; --ink:#16302e; --muted:#566b68; --line:#e6dccd;
+  --display:'Bricolage Grotesque',Inter,system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 Inter,system-ui,sans-serif}
+img{display:block;max-width:100%;height:auto}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--sun);outline-offset:3px;border-radius:6px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:16px;z-index:9;background:#fff;padding:8px 12px}
+.shell{max-width:1160px;margin:0 auto;padding:0 24px}
+h1,h2,h3{font-family:var(--display);font-weight:800;letter-spacing:-.03em;margin:0}
+h2{font-size:clamp(34px,4.6vw,56px);line-height:1;max-width:13ch}
+h3{font-size:22px;letter-spacing:-.01em;line-height:1.2}
+p{margin:0}
+.lede{font-size:clamp(18px,1.6vw,21px);color:var(--muted);max-width:36em}
+
+/* ---------- hero ---------- */
+.hero{background:var(--deep);color:var(--paper);position:relative;overflow:hidden}
+.nav{display:flex;align-items:center;justify-content:space-between;padding:22px 0}
+.brand{display:flex;align-items:center;gap:10px;color:var(--paper);text-decoration:none;font-family:var(--display);font-weight:800;font-size:21px;letter-spacing:-.02em}
+.brand img{width:38px;height:38px;border-radius:11px}
+.nav a.small{color:#cfe5e1;font-weight:600;font-size:15px;text-decoration:none}
+.nav a.small:hover{color:#fff}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:24px;align-items:center;padding:28px 0 0;min-height:640px}
+.hero h1{font-size:clamp(64px,10.5vw,148px);line-height:.88;letter-spacing:-.055em;margin-bottom:28px}
+.hero h1 span{display:block}
+.hero .lede{color:#cfe5e1;max-width:30em}
+.cta{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:34px 0 0}
+.btn{display:inline-flex;align-items:center;height:58px;padding:0 28px;border-radius:999px;background:var(--sun);color:var(--ink);
+  font-weight:700;font-size:17px;text-decoration:none;box-shadow:0 1px 0 rgba(0,0,0,.08)}
+.btn:hover{background:#ffdc85}
+.btn.dark{background:var(--deep);color:var(--paper)}
+.btn.dark:hover{background:var(--teal)}
+.soon{font-size:15px;color:#a9cbc6}
+.hero .soon{color:#a9cbc6}
+.facts{display:flex;flex-wrap:wrap;gap:8px 22px;margin:30px 0 56px;padding:0;list-style:none;color:#cfe5e1;font-size:15px}
+.facts li{display:flex;align-items:center;gap:8px}
+.facts li::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--mint)}
+
+.stage{position:relative;height:640px;align-self:end}
+.rings{position:absolute;width:820px;height:820px;right:-250px;top:-40px;pointer-events:none}
+.rings circle{fill:none;stroke-linecap:round}
+.rings .track{stroke:rgba(255,255,255,.07)}
+.rings .arc{transform:rotate(-90deg);transform-origin:50% 50%;animation:fill 1.6s cubic-bezier(.2,.8,.2,1) .2s both}
+@keyframes fill{from{stroke-dashoffset:var(--len)}}
+.phone{position:absolute;left:50%;bottom:-120px;transform:translateX(-46%);width:320px;border-radius:52px;padding:12px;background:#0a2422;
+  box-shadow:0 40px 80px rgba(0,0,0,.35),inset 0 0 0 2px rgba(255,255,255,.08)}
+.phone img{border-radius:40px;width:100%}
+.phone::before{content:"";position:absolute;top:24px;left:50%;transform:translateX(-50%);width:92px;height:26px;border-radius:20px;background:#0a2422;z-index:1}
+
+/* ---------- sections ---------- */
+section.band{padding:120px 0}
+.split{display:grid;grid-template-columns:5fr 6fr;gap:72px;align-items:center}
+.split.flip .copy{order:2}
+.copy > p{margin-top:22px}
+.shot{width:300px;margin:0 auto;border-radius:44px;padding:10px;background:#fff;box-shadow:0 30px 60px rgba(22,48,46,.14),0 0 0 1px var(--line)}
+.shot img{border-radius:35px}
+.pair{display:flex;gap:28px;align-items:flex-start;justify-content:center}
+
+/* crew demo */
+.crew{margin-top:34px;background:#fff;border:1px solid var(--line);border-radius:28px;padding:10px 8px;max-width:470px}
+.crew-head{display:flex;justify-content:space-between;align-items:baseline;padding:12px 16px 6px}
+.crew-head b{font-family:var(--display);font-size:20px;letter-spacing:-.02em}
+.crew-head span{font-size:14px;color:var(--teal);font-weight:700}
+.member{display:grid;grid-template-columns:52px 1fr auto 48px;gap:12px;align-items:center;padding:10px 14px;border-top:1px solid #f1eadf}
+.member:first-of-type{border-top:0}
+.av{position:relative;width:52px;height:52px}
+.av svg{position:absolute;inset:0;transform:rotate(-90deg)}
+.av i{position:absolute;inset:7px;border-radius:50%;display:grid;place-items:center;font-style:normal;font-weight:700;font-size:14px;color:var(--ink)}
+.who b{display:block;font-size:16px}.who small{color:var(--muted);font-size:14px}
+.state{font-weight:700;font-size:15px;color:var(--teal)}
+.state.rest{color:var(--muted)}
+.cheer{width:44px;height:44px;border-radius:14px;border:0;background:var(--sand);display:grid;place-items:center;cursor:pointer;color:var(--ink)}
+.cheer svg{width:22px;height:22px}
+.cheer[aria-pressed="true"]{background:#ffe3d9;color:#e4572e}
+.cheer[aria-pressed="true"] path{fill:currentColor}
+.cheer.pop svg{animation:pop .35s ease}
+@keyframes pop{50%{transform:scale(1.3)}}
+.toast{margin:8px 6px 4px;padding:12px 14px;border-radius:18px;background:#ffeee8;font-size:15px;min-height:46px}
+.toast b{font-weight:700}
+
+.list{list-style:none;padding:0;margin:30px 0 0;display:grid;gap:2px}
+.list li{display:flex;justify-content:space-between;gap:18px;padding:14px 0;border-bottom:1px solid var(--line)}
+.list li b{font-weight:700}
+.list li span{color:var(--muted);text-align:right}
+
+.plain{list-style:none;padding:0;margin:26px 0 0}
+.plain li{padding:6px 0 6px 28px;position:relative}
+.plain li::before{content:"";position:absolute;left:0;top:15px;width:14px;height:14px;border-radius:50%;border:3px solid var(--coral)}
+
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:26px 0 0;padding:0;list-style:none}
+.chips li{padding:8px 14px;border-radius:999px;background:#fff;border:1px solid var(--line);font-size:15px;font-weight:600}
+.note{margin-top:22px;font-size:15px;color:var(--muted)}
+
+.private{background:var(--sand)}
+.private-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:48px;margin-top:48px}
+.private-grid h3{margin-bottom:10px}
+.private-grid p{color:var(--muted);font-size:17px}
+.lock{display:inline-flex;align-items:center;gap:8px;margin-top:14px;font-size:14px;font-weight:700;color:var(--teal)}
+
+.final{background:var(--deep);color:var(--paper);text-align:center;padding:110px 0 120px;position:relative;overflow:hidden}
+.final h2{margin:0 auto;max-width:none;font-size:clamp(44px,7vw,96px);letter-spacing:-.05em}
+.final p.lede{color:#cfe5e1;margin:22px auto 0}
+.final .cta{justify-content:center}
+.final .rings{width:560px;height:560px;left:50%;top:50%;right:auto;transform:translate(-50%,-50%);opacity:.5}
+
+footer{padding:36px 0 52px;font-size:15px;color:var(--muted)}
+footer .shell{display:flex;flex-wrap:wrap;justify-content:space-between;gap:16px}
+footer ul{display:flex;flex-wrap:wrap;gap:6px 22px;list-style:none;margin:0;padding:0}
+footer a{color:var(--muted)}
+.fine{font-size:14px;color:var(--muted);max-width:56em}
+
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;min-height:0}
+  .stage{height:520px}
+  .rings{width:600px;height:600px;right:auto;left:50%;transform:translateX(-50%);top:10px}
+  .phone{width:270px;bottom:-110px;transform:translateX(-50%)}
+  .split{grid-template-columns:1fr;gap:48px}
+  .split.flip .copy{order:0}
+  section.band{padding:84px 0}
+  .private-grid{grid-template-columns:1fr;gap:32px}
+  .pair .shot:nth-child(2){display:none}
+}
+@media (max-width:480px){
+  body{font-size:17px}
+  .shell{padding:0 18px}
+  .member{grid-template-columns:46px 1fr auto 44px;gap:10px;padding:10px}
+  .av{width:46px;height:46px}
+  .list li{flex-direction:column;gap:2px}.list li span{text-align:left}
+}
+@media (prefers-reduced-motion:reduce){
+  .rings .arc,.cheer.pop svg{animation:none}
+}
+</style>
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="hero">
+  <div class="shell">
+    <nav class="nav" aria-label="Main">
+      <a class="brand" href="/fittogether/"><img src="/fittogether/img/icon-128.png" alt="">FitTogether</a>
+      <a class="small" href="https://play.google.com/store/apps/details?id=com.anuragstpl.fittogether">Get the app</a>
+    </nav>
+    <div class="hero-grid">
+      <div>
+        <h1><span>Get fit,</span><span>together.</span></h1>
+        <p class="lede">Start a crew with your friends, plan your workouts together and see each other's day. FitTogether fits your meals and moves around your health.</p>
+        <div class="cta">
+          <a class="btn" href="https://play.google.com/store/apps/details?id=com.anuragstpl.fittogether">Get it on Google Play</a>
+          <span class="soon">Coming soon to iPhone</span>
+        </div>
+        <ul class="facts"><li>Free, with no ads</li><li>Invite friends by email or username</li><li>Your health details stay private</li></ul>
+      </div>
+      <div class="stage" aria-hidden="true">
+        <svg class="rings" viewBox="0 0 820 820">
+          <circle class="track" cx="410" cy="410" r="370" stroke-width="54"/>
+          <circle class="track" cx="410" cy="410" r="300" stroke-width="54"/>
+          <circle class="track" cx="410" cy="410" r="230" stroke-width="54"/>
+          <circle class="arc" cx="410" cy="410" r="370" stroke-width="54" stroke="#ffd166" style="--len:2325" stroke-dasharray="2325" stroke-dashoffset="651"/>
+          <circle class="arc" cx="410" cy="410" r="300" stroke-width="54" stroke="#ff8a66" style="--len:1885;animation-delay:.35s" stroke-dasharray="1885" stroke-dashoffset="680"/>
+          <circle class="arc" cx="410" cy="410" r="230" stroke-width="54" stroke="#8fe3c8" style="--len:1445;animation-delay:.5s" stroke-dasharray="1445" stroke-dashoffset="580"/>
+        </svg>
+        <div class="phone"><img src="/fittogether/img/today.webp" width="640" height="1391" alt="FitTogether's Today screen: rings for workout, steps and water, today's run-walk and the crew's progress"></div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <section class="band">
+    <div class="shell split">
+      <div class="copy">
+        <h2>See your crew's day at a glance.</h2>
+        <p class="lede">Everyone's rings fill up as they move. Who's done, who's on it, who's resting. A tap sends a cheer, and the crew streak only grows when you all show up.</p>
+        <div class="crew" role="group" aria-label="Example crew">
+          <div class="crew-head"><b>Morning Movers</b><span>2 done, 1 resting</span></div>
+          <div class="member"><div class="av"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill="none" stroke="#eee6da" stroke-width="5"/><circle cx="26" cy="26" r="23" fill="none" stroke="#0e6b66" stroke-width="5" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="0"/></svg><i style="background:#8ec9ff">AR</i></div>
+            <div class="who"><b>Arjun</b><small>Run-walk, 34 min</small></div><span class="state">Done</span>
+            <button class="cheer" type="button" aria-pressed="false" data-name="Arjun" aria-label="Cheer Arjun"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
+          <div class="member"><div class="av"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill="none" stroke="#eee6da" stroke-width="5"/><circle cx="26" cy="26" r="23" fill="none" stroke="#0e6b66" stroke-width="5" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="0"/></svg><i style="background:#cbbcff">SO</i></div>
+            <div class="who"><b>Sofia</b><small>Strong knees, 28 min</small></div><span class="state">Done</span>
+            <button class="cheer" type="button" aria-pressed="false" data-name="Sofia" aria-label="Cheer Sofia"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
+          <div class="member"><div class="av"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill="none" stroke="#eee6da" stroke-width="5"/><circle cx="26" cy="26" r="23" fill="none" stroke="#ff8a66" stroke-width="5" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="95"/></svg><i style="background:#9fe6cd">KE</i></div>
+            <div class="who"><b>Kenji</b><small>Workout in progress</small></div><span class="state">34%</span>
+            <button class="cheer" type="button" aria-pressed="false" data-name="Kenji" aria-label="Cheer Kenji"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
+          <div class="member"><div class="av"><svg viewBox="0 0 52 52"><circle cx="26" cy="26" r="23" fill="none" stroke="#eee6da" stroke-width="5"/><circle cx="26" cy="26" r="23" fill="none" stroke="#0e6b66" stroke-width="5" stroke-linecap="round" stroke-dasharray="144.5" stroke-dashoffset="0"/></svg><i style="background:#ffd166">AM</i></div>
+            <div class="who"><b>Amara</b><small>Rest day</small></div><span class="state rest">Rest</span>
+            <button class="cheer" type="button" aria-pressed="false" data-name="Amara" aria-label="Cheer Amara"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/></svg></button></div>
+          <p class="toast" id="toast" aria-live="polite">Tap a heart to cheer someone on.</p>
+        </div>
+      </div>
+      <div class="pair">
+        <div class="shot"><img src="/fittogether/img/crew.webp" width="640" height="1391" loading="lazy" alt="The Crew screen: a crew goal of 100 km together, and who has worked out today"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="shell split flip">
+      <div class="copy">
+        <h2>Plans that get a little harder each week.</h2>
+        <p class="lede">Pick a plan on your own or as a crew. Each session comes with a timer, tips and the next move ready, and you can change any move's reps or time to fit your day.</p>
+        <ul class="list">
+          <li><b>Couch to 5K</b><span>8 weeks, 3 days a week</span></li>
+          <li><b>Spring 10K</b><span>8 weeks, 4 days a week</span></li>
+          <li><b>Strength basics</b><span>6 weeks, 3 days a week</span></li>
+          <li><b>Kind to knees</b><span>6 weeks, no jumping</span></li>
+          <li><b>Back care flow</b><span>4 weeks, 15 minutes a day</span></li>
+        </ul>
+      </div>
+      <div class="pair">
+        <div class="shot"><img src="/fittogether/img/plan.webp" width="640" height="1391" loading="lazy" alt="The Plan screen: this week's Couch to 5K sessions"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band" style="padding-top:0">
+    <div class="shell split">
+      <div class="copy">
+        <h2>Meals and moves that fit your health.</h2>
+        <p class="lede">Tell FitTogether about your health once. It picks everyday meals for your diet and allergies, and swaps any move that could strain a sore knee or back for a gentler one, with the reason shown.</p>
+        <ul class="chips" aria-label="Health needs FitTogether plans around">
+          <li>High blood pressure</li><li>Type 2 diabetes</li><li>High cholesterol</li><li>PCOS</li><li>Thyroid</li><li>Asthma</li>
+          <li>Knee pain</li><li>Lower back pain</li><li>Pregnancy</li><li>Vegetarian and vegan</li><li>Halal and kosher</li><li>Nut, dairy and gluten allergies</li>
+        </ul>
+        <p class="note">General guidance from public health advice, not medical advice. Check with your doctor before starting a new exercise or diet plan.</p>
+      </div>
+      <div class="pair">
+        <div class="shot"><img src="/fittogether/img/foryou.webp" width="640" height="1391" loading="lazy" alt="The For you screen: today's meals and gentler moves picked for knee pain"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band private">
+    <div class="shell">
+      <h2>Private by design.</h2>
+      <div class="private-grid">
+        <div><h3>Your health stays yours</h3><p>Your health details and weight are only ever visible to you. Your crew never sees them.</p>
+          <span class="lock"><svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V8a5 5 0 0 1 10 0v2m-11 0h12v10H6z" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linejoin="round"/></svg>Never shared</span></div>
+        <div><h3>You choose what friends see</h3><p>Switch on or off your daily progress, workout names, and steps and water, one by one.</p></div>
+        <div><h3>Your data, your call</h3><p>Download everything you've logged, or delete your account at any time, right in the app.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="final">
+    <svg class="rings" viewBox="0 0 820 820" aria-hidden="true">
+      <circle cx="410" cy="410" r="370" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="54"/>
+      <circle cx="410" cy="410" r="300" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="54"/>
+      <circle cx="410" cy="410" r="230" fill="none" stroke="rgba(255,255,255,.06)" stroke-width="54"/>
+    </svg>
+    <div class="shell" style="position:relative">
+      <h2>Start a crew today.</h2>
+      <p class="lede">It's free, with no ads. Invite your friends once you're in.</p>
+      <div class="cta">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=com.anuragstpl.fittogether">Get it on Google Play</a>
+        <span class="soon">Coming soon to iPhone</span>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="shell">
+    <p class="fine">FitTogether is made by AIPATH DIGINEXT PRIVATE LIMITED. It gives general guidance, not medical advice.</p>
+    <ul>
+      <li><a href="/fittogether/privacy/">Privacy</a></li>
+      <li><a href="/fittogether/terms/">Terms</a></li>
+      <li><a href="/fittogether/delete-account/">Delete your account</a></li>
+      <li><a href="/">More apps</a></li>
+    </ul>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var toast=document.getElementById('toast');
+  var cheered=[];
+  document.querySelectorAll('.cheer').forEach(function(b){
+    b.addEventListener('click',function(){
+      var on=b.getAttribute('aria-pressed')!=='true';
+      b.setAttribute('aria-pressed',on);
+      var n=b.dataset.name;
+      b.setAttribute('aria-label',(on?'Cheered ':'Cheer ')+n);
+      b.classList.remove('pop'); void b.offsetWidth; if(on) b.classList.add('pop');
+      cheered=on?cheered.concat(n):cheered.filter(function(x){return x!==n});
+      toast.innerHTML=cheered.length?'You cheered <b>'+cheered.join(', ')+'</b>. In the app, they see your cheer right away.':'Tap a heart to cheer someone on.';
+    });
+  });
+})();
+</script>
+</body></html>
