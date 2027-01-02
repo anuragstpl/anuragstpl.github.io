@@ -653,6 +653,54 @@
    ]
   },
   {
+   "id": "pixel",
+   "title": "Pixel Cities",
+   "blurb": "Retro pixel-art cities full of walkers, traffic and boats, day and night. One is free.",
+   "pack": "pack_pixel",
+   "walls": [
+    {
+     "id": "pixelsingapore",
+     "title": "Singapore",
+     "subtitle": "Pixel riverside",
+     "free": true,
+     "day": "v/pixelsingapore_d.mp4",
+     "night": "v/pixelsingapore_n.mp4",
+     "thumb": "t/pixelsingapore.jpg",
+     "thumbNight": "t/pixelsingapore_n.jpg"
+    },
+    {
+     "id": "pixeltokyo",
+     "title": "Tokyo",
+     "subtitle": "Pixel crossing",
+     "free": false,
+     "day": "v/pixeltokyo_d.mp4",
+     "night": "v/pixeltokyo_n.mp4",
+     "thumb": "t/pixeltokyo.jpg",
+     "thumbNight": "t/pixeltokyo_n.jpg"
+    },
+    {
+     "id": "pixelmumbai",
+     "title": "Mumbai",
+     "subtitle": "Pixel seafront",
+     "free": false,
+     "day": "v/pixelmumbai_d.mp4",
+     "night": "v/pixelmumbai_n.mp4",
+     "thumb": "t/pixelmumbai.jpg",
+     "thumbNight": "t/pixelmumbai_n.jpg"
+    },
+    {
+     "id": "pixelamsterdam",
+     "title": "Amsterdam",
+     "subtitle": "Pixel canal",
+     "free": false,
+     "day": "v/pixelamsterdam_d.mp4",
+     "night": "v/pixelamsterdam_n.mp4",
+     "thumb": "t/pixelamsterdam.jpg",
+     "thumbNight": "t/pixelamsterdam_n.jpg"
+    }
+   ]
+  },
+  {
    "id": "sports",
    "title": "Sports",
    "blurb": "Cricket grounds, football derbies and marathon mornings, full of fans.",
